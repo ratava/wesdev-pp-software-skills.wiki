@@ -22,4 +22,4 @@
 
 ---
 
-Source: [`wool.md`](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/videoexpress-scripting/references/styles/wool.md) · Shared image recipe, video pattern and consistency rules: [styles README](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/videoexpress-scripting/references/styles/README.md) · [Back to Home](Home)
+Source: [`wool.md`](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/videoexpress-scripting/references/styles/wool.md) · Shared image recipe, video pattern and consistency rules: [styles README](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/videoexpress-scripting/references/styles/README.md) · [Style catalogue](Styles) · [Back to Home](Home)

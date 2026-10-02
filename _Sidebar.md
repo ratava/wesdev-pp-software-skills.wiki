@@ -1,4 +1,10 @@
-**[Home](Home)**
+**[Home: How-To](Home)**
+- [Install](Home#1-install)
+- [Start methods](Home#3-choose-how-to-start)
+- [Operating modes](Home#6-generate-choose-an-operating-mode)
+- [Fixing problems](Home#7-fixing-problems)
+
+**[Style catalogue](Styles)**
 
 **See all styles**
 - [Existing presets reel](https://youtu.be/FGaEioxNt3Y)

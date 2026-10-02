@@ -1,76 +1,340 @@
-# VideoExpress Scripting Skill: Creative Mode Styles
+# VideoExpress Scripting Skill: How-To
 
-A Claude skill for planning, scripting and producing multi-clip videos in [VideoExpress](https://app.videoexpress.ai) 3.5 and later. This wiki is the visual catalogue of every Creative mode style the skill supports: each page has a ten-second demo clip, the medium phrase, the video style anchor, the stability line and the guards that made it hold.
+The VideoExpress Scripting skill turns an idea, a script or a song into a finished multi-clip video in [VideoExpress](https://app.videoexpress.ai) 3.5 and later. It plans the piece with you, writes a **prompt pack** (a start-image prompt and a paste-ready multishot video prompt for every clip), and then helps you generate, fix and assemble the clips. It can also drive VideoExpress for you in the browser.
 
-**See all styles:**
-- 🎬 [Existing presets reel](https://youtu.be/FGaEioxNt3Y): the VideoExpress Create Mode presets
-- 🎬 [v2.2 new styles reel](https://youtu.be/HKx2000WEyc): every style added in v2.2
-- 📺 [Full playlist](https://www.youtube.com/playlist?list=PLGPXytdy02o0)
+**See all styles:** 🎬 [Existing presets reel](https://youtu.be/FGaEioxNt3Y) · 🎬 [v2.2 new styles reel](https://youtu.be/HKx2000WEyc) · 📺 [Full playlist](https://www.youtube.com/playlist?list=PLGPXytdy02o0) · 📚 [Style catalogue](Styles)
 
-Repository: https://github.com/ratava/videoexpress-scripting-skill · Style index in the skill: [`references/styles/README.md`](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/videoexpress-scripting/references/styles/README.md)
+## Contents
 
-## Existing styles (11)
+1. [Install](#1-install)
+2. [The journey from idea to finished video](#2-the-journey-from-idea-to-finished-video)
+3. [Choose how to start](#3-choose-how-to-start)
+4. [Intake: the decisions](#4-intake-the-decisions)
+5. [Bible and prompt pack](#5-bible-and-prompt-pack)
+6. [Generate: choose an operating mode](#6-generate-choose-an-operating-mode)
+7. [Fixing problems](#7-fixing-problems)
+8. [Finish and export](#8-finish-and-export)
+9. [Quick tasks without a full project](#9-quick-tasks-without-a-full-project)
+10. [Tips that save credits](#10-tips-that-save-credits)
 
-| Style | Fits | Demo |
-|---|---|---|
-| [3D Animation](3D-Animation) | stylised feature-film CG | [▶ Watch](https://youtu.be/qQcF8onzAGw) |
-| [Claymation](Claymation) | sculpted clay, handmade and tactile | [▶ Watch](https://youtu.be/Xj4JVJzqC3o) |
-| [8-Bit Pixel](8-Bit-Pixel) | retro pixel art, near-static scenes | [▶ Watch](https://youtu.be/QHEKdrBPIzM) |
-| [Stop-Motion](Stop-Motion) | miniature puppet | [▶ Watch](https://youtu.be/ouCBoxXL2hI) |
-| [Comic Book](Comic-Book) | noir graphic novel | [▶ Watch](https://youtu.be/l-zHzzmK9uw) |
-| [Watercolor](Watercolor) | storybook, watercolour and ink | [▶ Watch](https://youtu.be/6wOwP6qJa0w) |
-| [Wool](Wool) | needle-felt miniature | [▶ Watch](https://youtu.be/YwhmdIJFs48) |
-| [Paper Cut](Paper-Cut) | layered diorama | [▶ Watch](https://youtu.be/fDcuHA-oaPQ) |
-| [Ghibli-style](Ghibli-style) | hand-drawn Japanese animation | [▶ Watch](https://youtu.be/9T50VTI5Tec) |
-| [Low-Poly](Low-Poly) | faceted CG, suits dynamic action | [▶ Watch](https://youtu.be/aqwHuPWymaI) |
-| [Cinematic Photoreal](Cinematic-Photoreal) | default realistic look | [▶ Watch](https://youtu.be/pe98WCh_HWo) |
+---
 
-## New in v2.2 (32)
+## 1. Install
 
-### Single-medium styles
-| Style | Fits | Demo |
-|---|---|---|
-| [Pencil Sketch](Pencil-Sketch) | coloured pencil over graphite | [▶ Watch](https://youtu.be/dareBG93Kko) |
-| [Pencil and Watercolour Picture Book (Little Golden Book)](Pencil-and-Watercolour-Picture-Book) | pencil line and wash throughout | [▶ Watch](https://youtu.be/NTSc4dnePb0) |
-| [Charcoal and Chalk](Charcoal-and-Chalk) | dark moody figures on toned paper | [▶ Watch](https://youtu.be/nmTOIFkUCW8) |
-| [Ink and Wash](Ink-and-Wash) | brush painting, empty paper | [▶ Watch](https://youtu.be/2fzdDCjFDf0) |
-| [Linocut](Linocut) | two-colour relief print, folk art | [▶ Watch](https://youtu.be/6bUPZf0Denc) |
-| [Gouache Picture Book](Gouache-Picture-Book) | flat opaque mid-century paint | [▶ Watch](https://youtu.be/JD_wf9ExGAw) |
-| [Risograph](Risograph) | two spot inks, halftone, zine | [▶ Watch](https://youtu.be/LjD_YSdnyWM) |
-| [Chalkboard](Chalkboard) | chalk diagrams on dark green | [▶ Watch](https://youtu.be/3oKW1gDU75A) |
-| [Engraving](Engraving) | sepia hatching, antique plates | [▶ Watch](https://youtu.be/WQeuXNsqbgQ) |
-| [Oil Painting](Oil-Painting) | impasto, old-master lighting | [▶ Watch](https://youtu.be/kUhlSxg5RVo) |
-| [Embroidery](Embroidery) | stitched thread on linen | [▶ Watch](https://youtu.be/UpSwVGyBDdU) |
-| [Tissue-Paper Collage](Tissue-Paper-Collage) | torn painted paper layers | [▶ Watch](https://youtu.be/S7umI-whnt0) |
-| [Blueprint](Blueprint) | white line on cyanotype, extrude not rotate | [▶ Watch](https://youtu.be/M70zJVSMZOY) |
-| [Rubber-Hose Cartoon](Rubber-Hose-Cartoon) | 1930s black-and-white cel | [▶ Watch](https://youtu.be/mIMmMPOeFqI) |
-| [Acrylic](Acrylic) | bold saturated thick paint | [▶ Watch](https://youtu.be/DSxSGc_ih2M) |
-| [Pure Watercolour](Pure-Watercolour) | transparent washes, no line | [▶ Watch](https://youtu.be/slTEpvHj_8E) |
-| [Mosaic](Mosaic) | glass tesserae, near-static | [▶ Watch](https://youtu.be/T5JEUEOc5Go) |
-| [Stained Glass](Stained-Glass) | leaded window, light-driven motion | [▶ Watch](https://youtu.be/kB2DqLNJOh8) |
-| [Origami](Origami) | folded paper on a tabletop | [▶ Watch](https://youtu.be/OEARd_3Dcm4) |
-| [Nihonga](Nihonga) | mineral pigment on gold leaf | [▶ Watch](https://youtu.be/L-0-JdbrYXw) |
-| [Suibokuga](Suibokuga) | sumi-e with kasure and nijimi | [▶ Watch](https://youtu.be/RA3Lk-nwoW8) |
+| Platform | How |
+|---|---|
+| **Claude** (web, desktop, mobile) | Download `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) and upload it under **Settings → Capabilities → Skills**. |
+| **Claude Code** | Copy the `claude/videoexpress-scripting` folder into `~/.claude/skills/` or your project's `.claude/skills/`. |
+| **ChatGPT** | Upload `videoexpress-scripting-chatgpt.zip` in ChatGPT's skills settings (or paste `SKILL.md` into a Project's instructions if your plan has no skills yet). |
+| **Codex** | Copy `chatgpt/videoexpress-scripting` into `~/.agents/skills/` or your repo's `.agents/skills/`. Invoke with `$videoexpress-scripting`. |
 
-### Hybrid two-media styles
-| Style | Fits | Demo |
-|---|---|---|
-| [Hybrid: Pencil on Gouache](Hybrid-Pencil-on-Gouache) | drawn character, painted set | [▶ Watch](https://youtu.be/wnD7Ux3G8B8) |
-| [Hybrid: Charcoal on Watercolour](Hybrid-Charcoal-on-Watercolour) | dark figure, wash landscape | [▶ Watch](https://youtu.be/HDWhMq59pGU) |
-| [Hybrid: Clay on Painted Set](Hybrid-Clay-on-Painted-Set) | puppet before a flat backdrop | [▶ Watch](https://youtu.be/tSFelICuM9I) |
-| [Hybrid: Felt on Paper](Hybrid-Felt-on-Paper) | wool figure in a cut-paper diorama | [▶ Watch](https://youtu.be/SS6PwDzaiVk) |
-| [Hybrid: Pixels on Paint](Hybrid-Pixels-on-Paint) | sprite over painted scenery | [▶ Watch](https://youtu.be/6KNy8vCf45k) |
+**For the automated mode** you also need a browser-capable assistant: **Claude in Chrome** for Claude, or ChatGPT agent mode / the Codex app or Chrome extension. Planning and prompt writing work without it.
 
-### Anime styles
-| Style | Fits | Demo |
-|---|---|---|
-| [Anime: Modern Digital TV](Anime-Modern-Digital-TV) | clean line, soft gradients, bloom | [▶ Watch](https://youtu.be/5nhmZLTJdI0) |
-| [Anime: Shōjo](Anime-Shojo) | fine line, luminous eyes, screentone | [▶ Watch](https://youtu.be/bKFav3Dp5dI) |
-| [Anime: 1990s Cel](Anime-1990s-Cel) | bold ink, hard cel, film grain | [▶ Watch](https://youtu.be/-P3H4GO4mCw) |
-| [Anime: Shōnen Action](Anime-Shonen-Action) | thick line, speed lines, one fast beat | [▶ Watch](https://youtu.be/9RIUV06uVfA) |
-| [Anime: Cyberpunk 90s Cel](Anime-Cyberpunk-90s-Cel) | muted teal, rain, dense painted city | [▶ Watch](https://youtu.be/SaFG80NfwnA) |
-| [Anime: Mecha](Anime-Mecha) | hard-surface cel, hangar | [▶ Watch](https://youtu.be/V5gI8FeqX8Q) |
+Start a conversation with something like *"I've got an idea for a VideoExpress video. Help me plan it."* The skill takes over from there.
 
-## How each demo was made
+---
 
-Every clip is a ten-second Creative mode test: a start image with the style name as a title, then a single-beat multishot prompt that holds the title for three seconds, fades it, and performs one small action with one camera move. Styles marked *grade pending* in the index have demos but are still being reviewed.
+## 2. The journey from idea to finished video
+
+```mermaid
+flowchart TD
+    A["You: an idea, a script, images, or a song"] --> B["Choose how to start"]
+    B --> C["Intake: decision rounds with suggestions"]
+    C --> D["Feasibility check: what VE does well and badly"]
+    D --> E{"Development tests? (optional)"}
+    E -- yes --> F["Style / character / motion / sound / lip-sync tests"]
+    F --> G
+    E -- no --> G["Sign off: brief, Core Bible, script, production plan"]
+    G --> H["Prompt pack: start images + multishot prompt per clip"]
+    H --> I{"Who operates VideoExpress?"}
+    I -- "You" --> J["Manual mode: paste prompts, pick takes"]
+    I -- "Claude / agent" --> K["Automated mode: Claude drives, you approve"]
+    I -- "Both" --> L["Shared mode: split the work"]
+    J --> M["Review takes"]
+    K --> M
+    L --> M
+    M --> N{"Problem in a take?"}
+    N -- yes --> O["Diagnose mechanism, fix globally, sweep clips"]
+    O --> H
+    N -- no --> P["Save last frame, add to timeline"]
+    P --> Q{"More clips?"}
+    Q -- yes --> H
+    Q -- no --> R["Edit: trims, captions, transitions, music"]
+    R --> S["Export the finished video"]
+```
+
+Every arrow that crosses a sign-off is a gate: nothing is generated until you have approved the plan, and nothing is chained or kept until you have picked it.
+
+---
+
+## 3. Choose how to start
+
+The skill opens with one question card: **"How do you want to start?"** Each answer takes a different route into the same production pipeline.
+
+```mermaid
+flowchart LR
+    S(["How do you want to start?"]) --> A1["1. A concept or idea"]
+    S --> B1["2. A full or partial script"]
+    S --> C1["3. Existing images or footage"]
+    S --> D1["4. Something else"]
+    A1 --> PA["Path A: concept first"]
+    B1 --> PB["Path B: script first"]
+    C1 --> PC["Path A, with your images as fixed references"]
+    D1 --> PD["Claude asks, then routes to A or B"]
+    PA --> J(["Decision rounds → Core Bible → prompt pack"])
+    PB --> J
+    PC --> J
+    PD --> J
+```
+
+### Path A: concept first
+
+```mermaid
+flowchart TD
+    A["Describe the idea in a sentence or two, plus anything you already know"] --> B["Claude reflects it back as 2–3 ways to realise it in VE, with clip cost and risk"]
+    B --> C["Decision rounds (section 4), each with a suggested default"]
+    C --> D{"Who writes the script?"}
+    D -- "Claude" --> E["Scene table and beat outline → review → full script → review"]
+    D -- "Together" --> E2["Scene by scene, review each"]
+    D -- "You" --> E3["You write, Claude adapts to VE clips"]
+    E --> F["Feasibility check"]
+    E2 --> F
+    E3 --> F
+    F --> G["Core Bible built from decisions and script"]
+    G --> H["Optional development tests"]
+    H --> I["Production plan → prompt pack"]
+```
+
+### Path B: script first
+
+```mermaid
+flowchart TD
+    A["Paste, upload or link the script (an outline or dialogue only is fine)"] --> B["Claude extracts characters, locations, props, lines, sound cues, tone"]
+    B --> C["Gaps and contradictions flagged"]
+    C --> D["One summary card to confirm what the script already decides"]
+    D --> E["Only the decision rounds the script doesn't answer"]
+    E --> F["Adapt to VE: clips of 3–10 s; dialogue method per clip; risky beats split or reworked"]
+    F --> G["Review round on the clip breakdown"]
+    G --> H["Core Bible → optional tests → production plan → prompt pack"]
+```
+
+### Path C: existing images or footage
+
+Same as Path A, but Claude starts by reading your images (a character, a location, a storyboard) and treats them as fixed references: they become Consistent Character slots, start images, or the basis for the bible blocks.
+
+---
+
+## 4. Intake: the decisions
+
+Questions come as tappable cards, one topic at a time, each with a one-line recommendation. Anything you've already said is confirmed in a summary rather than asked again, and a running "decisions so far" list lets you correct anything.
+
+```mermaid
+flowchart LR
+    A["Delivery: use, platform, aspect ratio, length, audience, tone"] --> B["Look: art style, palette, camera language, on-screen text"]
+    B --> C["Characters and world: cast, Consistent Character, designs, references, locations, props"]
+    C --> D["Sound and dialogue: production sound, music, lip-sync method, narration, voices"]
+    D --> E["Script: who writes, structure, transitions"]
+    E --> F["Logistics: credit budget, takes per clip, who operates VE, chaining, editing, review cadence"]
+```
+
+**Art style.** Claude offers three styles that suit the concept, each with strengths and risks. All 43 supported styles, with demo clips, are in the [style catalogue](Styles).
+
+**Feasibility check.** Before the bible is written, the plan is compared against what VideoExpress does well (one clear subject, steady camera, light changes, two-character staging, short dialogue), what needs care (long chains, POV, night and neon, crowds), and what it does badly (text in footage, many-limbed characters, complex fights in one clip). Workarounds are proposed before anything is committed.
+
+**Development tests** (each a yes/no card, one take each): style image, character reference image on grey, location image, motion clip, sound clip, lip-sync clip. Wording that worked is folded back into the bible.
+
+**Sign-off outputs:** the project brief, the Core Bible, the script and clip breakdown, and the production plan.
+
+---
+
+## 5. Bible and prompt pack
+
+The **Core Bible** holds the locked text that every prompt reuses word for word: the style anchor and style line, character and outfit blocks, location blocks, props and effects, voices, the sound palette, and the fixed left/right layout for multi-character scenes.
+
+The **prompt pack** is a living document:
+
+1. **Overview**: scene table, references per clip, the paste rule (only text inside code blocks is pasted).
+2. **Global rules** for this project.
+3. **Bible.**
+4. **Per scene**: start-image prompts, then each clip's header (*clip · time range · VE length · FRESH from image X or CHAIN from clip N · role*) and its full multishot prompt.
+5. **Edit, timing and QC**: trims, transitions, the per-take QC checklist, open items.
+
+Each video prompt uses VE's multishot tags: `[REFERENCE USE]`, `[IDENTITY / CONTINUITY]`, `[SCENE]`, timed `[ACTION 0-5s]` segments, `[CAMERA]`, `[LIGHT AND IMAGE]`, `[PRODUCTION SOUND]` and `[NEGATIVES]`. Stylised looks open with a style anchor sentence and close every `[LIGHT AND IMAGE]` with the style's stability line.
+
+```mermaid
+flowchart LR
+    S["Scene"] --> I1["Start image prompt (FRESH)"]
+    I1 --> C1["Clip 1: multishot prompt"]
+    C1 --> F1["Last frame saved"]
+    F1 --> C2["Clip 2: CHAIN from clip 1"]
+    C2 --> F2["Last frame saved"]
+    F2 --> C3["Clip 3: CHAIN, or FRESH start image at a hard beat"]
+```
+
+Chaining gives smoother continuity but drift accumulates; fresh start images give control. The usual plan mixes both: a fresh start at each scene and at difficult beats.
+
+---
+
+## 6. Generate: choose an operating mode
+
+### VideoExpress settings (every mode)
+
+| Setting | Rule |
+|---|---|
+| Use Creative mode | On for every image |
+| Automatically enhance my image prompt | Off (it re-ticks itself; check before every image) |
+| Automatically enhance my video prompt | **Never on**: it rewrites the prompt and drops the bible |
+| Advanced Mode + Manual Video Length | On; slider set to the clip's length |
+| Use Consistent Character | On for clips with the reference characters, off for empty or POV shots |
+| Video Only (No Sound) | Off when the prompt has a `[PRODUCTION SOUND]` block |
+| Lipsync HD Video | Only for Lipsync-dialog clips; set the length first |
+| Share this in the public gallery | Off unless you want it |
+
+### Mode 1: Manual (you operate VideoExpress)
+
+```mermaid
+flowchart TD
+    A["Open Create Video From Prompt"] --> B["Paste the start-image prompt, check settings, Create Image"]
+    B --> C{"Pick a candidate (2 per pass)"}
+    C -- "neither" --> B
+    C -- "left or right" --> D["Save the image to My AI Images"]
+    D --> E["Paste the clip's video prompt exactly, set length and switches"]
+    E --> F["Create Video once per take (e.g. 5 takes, ~8 s apart)"]
+    F --> G["Wait for renders, refresh My AI Videos"]
+    G --> H{"A good take?"}
+    H -- "no" --> X["Send Claude the frame or describe the fault"]
+    X --> Y["Claude diagnoses and revises the prompt"]
+    Y --> E
+    H -- "yes" --> I["Save Last Frame (unique name) → Add to Timeline → Save project"]
+    I --> J{"Next clip chains?"}
+    J -- "yes" --> K["Use from Library → pick the saved last frame"]
+    K --> E
+    J -- "no, fresh" --> B
+```
+
+### Mode 2: Automated (Claude drives VideoExpress)
+
+Claude operates app.videoexpress.ai in your browser with **Claude in Chrome** (or an agent mode on ChatGPT/Codex). It pastes prompts exactly, sets every switch, submits the takes and manages the library and timeline. **You stay in charge of every creative choice**: Claude stops at each checkpoint with a question card, and the skill has no unattended mode by design.
+
+Ask, for example: *"Open VideoExpress and generate clips 1 to 5 from my approved script, five takes each, stopping for me to pick each take."*
+
+**Session setup**
+
+```mermaid
+flowchart TD
+    A["Claude asks: one tab or two? (two is normal)"] --> B["Creation tab: Create with AI → Create Video From Prompt, left open all session"]
+    A --> C["Review tab: open or create the project, Save it with a name"]
+    B --> D["Settings checked by reading the page, not by screenshot"]
+    C --> E["Media Library → My AI Videos, sorted Newest"]
+    D --> F(["Ready for the per-clip cycle"])
+    E --> F
+```
+
+**Per-clip cycle**
+
+```mermaid
+flowchart TD
+    A["Load the opening image: new start image, or the saved last frame by name"] --> B["Claude inspects the frame against the plan"]
+    B --> C{"Checkpoint: image OK?"}
+    C -- "regenerate" --> A
+    C -- "use it" --> D["Set Consistent Character and reference slots"]
+    D --> E["Enter the prompt with its caption label; verify a unique phrase is present"]
+    E --> F["Verify length, Video Only, Lipsync, sharing, enhance-off"]
+    F --> G["Submit takes ~8 s apart, recording grid positions"]
+    G --> H["Confirm the tiles exist (rendering %)"]
+    H --> I{"Card: Have the generations finished?"}
+    I -- "not yet" --> I
+    I -- "yes" --> J{"Card: which take? (check for drift)"}
+    J -- "none" --> K["Diagnose and revise (section 7)"]
+    K --> E
+    J -- "take N" --> L["Save Last Frame with a unique name"]
+    L --> M["Add to Timeline → Save project"]
+    M --> N{"After clip 1 (and 2): harden prompts from a real frame?"}
+    N -- "yes" --> O["Compare frame to bible; update blocks for clips not yet made"]
+    O --> P(["Next clip"])
+    N -- "later" --> P
+```
+
+Why it pauses between submit and review: renders take minutes and the assistant can only act while replying, so it submits, confirms the tiles and asks whether they've finished, rather than waiting inside a reply.
+
+**Recovery** is built in: after a page reload Claude reopens the saved project and checks the timeline count; if the window shrinks or a tab changes, it stops and asks; if you fixed something yourself, it carries on from your state.
+
+### Mode 3: Shared
+
+Split the work however suits you, for example Claude generates start images and submits takes while you review and assemble the timeline. Claude never undoes changes you make in the same tabs; it reports what it finds and asks.
+
+### Dialogue clips
+
+```mermaid
+flowchart LR
+    Q{"Does the clip have action besides talking?"} -- yes --> A["Method A: quoted lines in the multishot prompt; set the length by hand (~2 s per short line)"]
+    Q -- "no, talking heads" --> B["Method B: Lipsync HD dialog; up to 2 actors, each line under 100 characters; timing automatic"]
+```
+
+Two speakers per clip, maximum. In clips without dialogue, mouths stay closed or out of view.
+
+---
+
+## 7. Fixing problems
+
+Report failures one at a time, ideally with a frame. The skill diagnoses the **mechanism**, fixes it once in the bible or rules, and sweeps every clip not yet generated.
+
+```mermaid
+flowchart TD
+    A["You report a fault, with a frame if possible"] --> B["Claude matches it to the failure → cause → rule table"]
+    B --> C["Fix applied globally (bible block or rule)"]
+    C --> D["Sweep: every ungenerated clip with the same risk updated"]
+    D --> E["Retake the failed clip"]
+    E --> F{"Fixed after two rounds?"}
+    F -- yes --> G(["Continue"])
+    F -- no --> H["Isolation test: fixed base prompt, one variable per take, plus a control take"]
+    H --> I["Keep what worked; record it"]
+    I --> G
+```
+
+Common faults it handles: camera direction flipping, outfit and accessory drift, environments changing, stylised clips turning realistic, scenes darkening, text appearing in footage, props changing shape, actions happening late or in place, background hiss and unwanted music. If a sequence drifts too far from the concept, the skill will say so and offer to restart it rather than patch clip by clip.
+
+---
+
+## 8. Finish and export
+
+```mermaid
+flowchart LR
+    A["Timeline of kept takes"] --> B["Trim heads and tails; retime to the music or narration"]
+    B --> C["Titles and captions with Text Animations / Automatic Captions (never generated in-clip)"]
+    C --> D["Transitions: cuts, match cuts, fades"]
+    D --> E["Music, narration, sound mix"]
+    E --> F["Filters and final QC"]
+    F --> G["Export Video"]
+```
+
+Save the project after every couple of timeline additions; only a saved timeline survives a reload.
+
+---
+
+## 9. Quick tasks without a full project
+
+You don't have to run intake to use the skill:
+
+- *"Write a multishot prompt for this start frame: the camera should orbit her while she walks through the market."*
+- *"Give me an image and clip prompt for Bella in the Linocut style."*
+- *"My chained clips keep reversing camera direction. How do I fix it?"*
+- *"Script a ten-clip short in claymation."*
+
+For a single prompt, Claude reads only the template, the prompt rules and whichever reference or [style sheet](Styles) the clip needs.
+
+---
+
+## 10. Tips that save credits
+
+- **Match the frame, not the plan.** Write each prompt against the image actually loaded.
+- **Paste bible blocks word for word**; when a start image nails the look, reuse that image prompt's wording.
+- **End chained clips on full-body framing** and check the cut frame before chaining.
+- **Keep effects adding light**, never replacing it; restate brightness in the last segment.
+- **Transient sounds with silence between them**, no ambient beds.
+- **One clear beat and one camera move per segment.**
+- **Use a development test** before committing to a style or a hard action beat.
+
+---
+
+Repository: https://github.com/ratava/videoexpress-scripting-skill · Licence: CC BY-NC 4.0 · Independent community skill, not affiliated with VideoExpress or PaulPonna.com.
