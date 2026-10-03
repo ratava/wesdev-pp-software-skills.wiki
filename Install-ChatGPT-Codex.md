@@ -1,6 +1,6 @@
 # Install via marketplace in ChatGPT Codex
 
-1. In ChatGPT Codex click on your user icon in the bottom left and go to Setttings -> Plugins (Under Integrations) 
+1. In ChatGPT Codex click on your user icon in the bottom left and go to Settings -> Plugins (under Integrations) 
 
 2. Click on the Add button (Top right) -> Add a Marketplace
 
@@ -11,13 +11,13 @@
 <img width="619" height="429" alt="Screenshot 2026-10-03 152225" src="https://github.com/user-attachments/assets/a3eff59d-7abb-43e4-8036-edb2b481ba90" />
 
 4. Click on Add Marketplace
-5. Click on Personal Under Plugins
+5. Click on Personal under Plugins
 
 <img width="413" height="140" alt="ChatGPT-Plugin-Personal" src="https://github.com/user-attachments/assets/53244a94-9cb7-493b-87ba-e065ce3527af" />
 6. Click on the + next to VideoExpress Scripting
 
 <img width="905" height="389" alt="ChatGPT-Add" src="https://github.com/user-attachments/assets/c7c80d84-e417-49f9-a74d-5e9854afb00c" />
 
-7. The Skill should now be installed. 
+7. The plugin should now be installed. Start a chat and try "I've got an idea for a VideoExpress video. Help me plan it." 
 
 <img width="919" height="407" alt="ChatGPT-Installed" src="https://github.com/user-attachments/assets/bf09a3d4-0e9d-4ca9-9491-f08f355a1e2a" />

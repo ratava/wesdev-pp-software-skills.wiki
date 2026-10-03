@@ -25,8 +25,9 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 |---|---|
 | **Claude** (web, desktop, mobile) | Download `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) and upload it under **Settings → Capabilities → Skills**. |
 | **Claude Code** | Copy the `claude/videoexpress-scripting` folder into `~/.claude/skills/` or your project's `.claude/skills/`. |
-| **ChatGPT** | Upload `videoexpress-scripting-chatgpt.zip` in ChatGPT's skills settings (or paste `SKILL.md` into a Project's instructions if your plan has no skills yet). |
-| **Codex** | Copy `chatgpt/videoexpress-scripting` into `~/.agents/skills/` or your repo's `.agents/skills/`. Invoke with `$videoexpress-scripting`. |
+| **ChatGPT and Codex** (recommended) | Add this repo as a plugin marketplace: **Settings → Plugins → Add → Add a Marketplace**, source `ratava/videoexpress-scripting-skill`, then install VideoExpress Scripting from the **Personal** tab. Step-by-step with screenshots: [[Install ChatGPT Codex]]. From the Codex CLI: `codex plugin marketplace add ratava/videoexpress-scripting-skill`. |
+| **ChatGPT** without plugins | Upload `videoexpress-scripting-chatgpt.zip` in ChatGPT's skills settings (or paste `SKILL.md` into a Project's instructions if your plan has no skills yet). |
+| **Codex** as a plain skill | Copy `chatgpt/skills/videoexpress-scripting` into `~/.agents/skills/` or your repo's `.agents/skills/`. Invoke with `$videoexpress-scripting`. |
 
 **For the automated mode** you also need a browser-capable assistant: **Claude in Chrome** for Claude, or ChatGPT agent mode / the Codex app or Chrome extension. Planning and prompt writing work without it.
 
