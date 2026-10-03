@@ -1,5 +1,6 @@
 **[Home: How-To](Home)**
 - [Install](Home#1-install)
+  - [Claude Desktop marketplace](Install-Claude-Desktop)
   - [ChatGPT / Codex marketplace](Install-ChatGPT-Codex)
 - [Start methods](Home#3-choose-how-to-start)
 - [Operating modes](Home#6-generate-choose-an-operating-mode)

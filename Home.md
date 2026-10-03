@@ -23,8 +23,7 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 
 | Platform | How |
 |---|---|
-| **Claude Desktop** (recommended) | Add this repo as a plugin marketplace: **Customize → Personal plugins → + → Browse plugins → Add marketplace**, enter `ratava/videoexpress-scripting-skill`, click **Sync**, then install VideoExpress Scripting. Chat and the Code tab keep separate plugins, so install in both if you use both. To update, remove and reinstall from the marketplace. |
-| **Claude Code** | `claude plugin marketplace add ratava/videoexpress-scripting-skill` then `claude plugin install videoexpress-scripting@videoexpress-scripting`. Or copy `claude/skills/videoexpress-scripting` into `~/.claude/skills/` or your project's `.claude/skills/`. |
+| **Claude Desktop** (recommended) | Add this repo as a plugin marketplace: **Customize → Personal plugins → + → Browse plugins → Add marketplace**, enter `ratava/videoexpress-scripting-skill`, click **Sync**, then install VideoExpress Scripting. Step-by-step with screenshots: [[Install Claude Desktop]]. To update, remove and reinstall from the marketplace. |
 | **Claude** web or mobile | Download `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) and upload it under **Settings → Capabilities → Skills**. |
 | **ChatGPT and Codex** (recommended) | Add this repo as a plugin marketplace: **Settings → Plugins → Add → Add a Marketplace**, source `ratava/videoexpress-scripting-skill`, then install VideoExpress Scripting from the **Personal** tab. Step-by-step with screenshots: [[Install ChatGPT Codex]]. From the Codex CLI: `codex plugin marketplace add ratava/videoexpress-scripting-skill`. |
 | **ChatGPT** without plugins | Upload `videoexpress-scripting-chatgpt.zip` in ChatGPT's skills settings (or paste `SKILL.md` into a Project's instructions if your plan has no skills yet). |
