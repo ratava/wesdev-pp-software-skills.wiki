@@ -6,6 +6,7 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 
 ## Contents
 
+- [Requirements and Recommendations](Requirements-and-Recommendations) (read first)
 1. [Install](#1-install)
 2. [The journey from idea to finished video](#2-the-journey-from-idea-to-finished-video)
 3. [Choose how to start](#3-choose-how-to-start)
@@ -21,10 +22,12 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 
 ## 1. Install
 
+> **Before you install:** check [[Requirements and Recommendations]]. A paid plan isn't strictly required, but a full production with browser control can exhaust a free plan's limits, and paid models write more detailed, better-informed prompts.
+
 | Platform | How |
 |---|---|
-| **Claude Desktop** (recommended) | Add this repo as a plugin marketplace: **Customize → Personal plugins → + → Browse plugins → Add marketplace**, enter `ratava/videoexpress-scripting-skill`, click **Sync**, then install VideoExpress Scripting. Step-by-step with screenshots: [[Install Claude Desktop]]. To update, remove and reinstall from the marketplace. |
-| **Claude** web or mobile | Download `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) and upload it under **Settings → Capabilities → Skills**. |
+| **Claude Desktop** (recommended) | Add this repo as a plugin marketplace: **Customize → Personal plugins → + → Browse plugins → Add marketplace**, enter `ratava/videoexpress-scripting-skill`, click **Sync**, then install VideoExpress Scripting. Step-by-step with screenshots: [[Install Claude Desktop]]. Updates arrive automatically while **Sync automatically** is left on. |
+| **Claude** web or mobile | Download `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) and upload it under **Customize → Skills** (turn on **Code execution and file creation** under **Settings → Capabilities** first). |
 | **ChatGPT and Codex** (recommended) | Add this repo as a plugin marketplace: **Settings → Plugins → Add → Add a Marketplace**, source `ratava/videoexpress-scripting-skill`, then install VideoExpress Scripting from the **Personal** tab. Step-by-step with screenshots: [[Install ChatGPT Codex]]. From the Codex CLI: `codex plugin marketplace add ratava/videoexpress-scripting-skill`. |
 | **ChatGPT** without plugins | Upload `videoexpress-scripting-chatgpt.zip` in ChatGPT's skills settings (or paste `SKILL.md` into a Project's instructions if your plan has no skills yet). |
 | **Codex** as a plain skill | Copy `chatgpt/skills/videoexpress-scripting` into `~/.agents/skills/` or your repo's `.agents/skills/`. Invoke with `$videoexpress-scripting`. |

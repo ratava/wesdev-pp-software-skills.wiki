@@ -2,7 +2,7 @@
 
 Claude Desktop can add this repo as a **personal plugin marketplace** and install the VideoExpress Scripting skill from it. You only do the marketplace step once; after that the skill appears in the plugin list like any other.
 
-**Before you start:** you need the Claude Desktop app (Windows or macOS) on a plan with plugins enabled. The marketplace is public, so no GitHub sign-in is needed.
+**Before you start:** you need the Claude Desktop app (Windows or macOS) on a **paid Claude plan** (Pro, Max, Team or Enterprise), because plugins aren't available on Free. On Free, upload the zip instead; see [Requirements and Recommendations](Requirements-and-Recommendations). The marketplace is public, so no GitHub sign-in is needed.
 
 1. Open Claude Desktop and click **Plugins** in the left sidebar under Customize.
 <img width="1273" height="960" alt="VE_Claude_Plugins" src="https://github.com/user-attachments/assets/9a1a4f99-1633-4786-9ce6-e73c949e2983" />
@@ -31,7 +31,7 @@ ratava/videoexpress-scripting-skill
 
 ## Updating
 
-Providing the **Sync automatically** option was not turned off in teh **Add marketplace** screen the skill will be updated automatically when a new version is released
+Providing the **Sync automatically** option was not turned off in the **Add Marketplace** screen the skill will be updated automatically when a new version is released.
 
 ## If something doesn't work
 - **The Plugins section is greyed out or the marketplace list is empty.** Plugins aren't available on your plan or workspace yet, or `plugins.claude.ai` isn't reachable from your network. Restart the app and try again; if it persists, use the zip install on the [Home page](Home#1-install) instead.

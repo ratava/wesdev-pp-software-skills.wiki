@@ -1,4 +1,5 @@
 **[Home: How-To](Home)**
+- [Requirements & Recommendations](Requirements-and-Recommendations)
 - [Install](Home#1-install)
   - [Claude Desktop marketplace](Install-Claude-Desktop)
   - [ChatGPT / Codex marketplace](Install-ChatGPT-Codex)

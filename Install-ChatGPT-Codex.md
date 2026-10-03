@@ -1,5 +1,7 @@
 # Install via marketplace in ChatGPT Codex
 
+**Before you start:** plugins install on every ChatGPT plan, including Free, but usage limits and model quality differ a lot between plans. See [Requirements and Recommendations](Requirements-and-Recommendations).
+
 1. In ChatGPT Codex click on your user icon in the bottom left and go to Settings -> Plugins (under Integrations) 
 
 2. Click on the Add button (Top right) -> Add a Marketplace
