@@ -4,51 +4,36 @@ Claude Desktop can add this repo as a **personal plugin marketplace** and instal
 
 **Before you start:** you need the Claude Desktop app (Windows or macOS) on a plan with plugins enabled. The marketplace is public, so no GitHub sign-in is needed.
 
-1. Open Claude Desktop and click **Customize** in the left sidebar.
+1. Open Claude Desktop and click **Plugins** in the left sidebar under Customize.
+<img width="1273" height="960" alt="VE_Claude_Plugins" src="https://github.com/user-attachments/assets/9a1a4f99-1633-4786-9ce6-e73c949e2983" />
 
-<!-- screenshot: left sidebar with Customize highlighted -->
-<img alt="Claude Desktop sidebar with Customize highlighted" src="" />
+2. Choose **+ Add**.
+<img width="1265" height="327" alt="VE_Claude_Plugins_Add" src="https://github.com/user-attachments/assets/39feff3e-de8e-474c-a84b-129f8cb5ed57" />
 
-2. Scroll to **Personal plugins** and click the **+** button next to it.
+3. Choose **Add Marketplace**.
+<img width="938" height="213" alt="VE_Claude_Plugins_Add_Marketplace" src="https://github.com/user-attachments/assets/183488bf-5016-498a-bfed-e20c09d6e051" />
 
-<!-- screenshot: Personal plugins heading with the + button -->
-<img alt="Personal plugins section with the plus button" src="" />
-
-3. Choose **Browse plugins**.
-
-<!-- screenshot: the menu that opens from +, showing Browse plugins -->
-<img alt="Browse plugins option" src="" />
-
-4. Choose **Add Marketplace**.
-
-<!-- screenshot: the Add Marketplace control in the plugin browser -->
-<img alt="Add Marketplace option" src="" />
-
-5. Enter the source and click **Sync**:
+4. Enter the source and click **Sync**:
 
 ```
 ratava/videoexpress-scripting-skill
 ```
 
-<!-- screenshot: Add Marketplace dialog with the source filled in -->
-<img alt="Add Marketplace dialog with ratava/videoexpress-scripting-skill entered" src="" />
+<img width="726" height="399" alt="VE_Claude_Marketplace" src="https://github.com/user-attachments/assets/b7775ac2-9fe7-4ee5-935d-ae6dc97a6041" />
 
-6. The **VideoExpress Scripting** marketplace now appears in your list. Open it and click **Install** on **VideoExpress Scripting**.
+5. The **VideoExpress Scripting** marketplace now appears in your list. Open it and click **Install** on **VideoExpress Scripting**.
 
-<!-- screenshot: the marketplace listing with the Install button -->
-<img alt="VideoExpress Scripting plugin with the Install button" src="" />
+<img width="899" height="130" alt="VE_Claude_Marketplace_add" src="https://github.com/user-attachments/assets/dae849a7-b213-410b-8e0f-a1cb3eb81ad9" />
 
-7. The plugin should now be installed and enabled. Start a chat and try: *"I've got an idea for a VideoExpress video. Help me plan it."*
+6. The plugin should now be installed and enabled. Start a chat and try: *"I've got an idea for a VideoExpress video. Help me plan it."*
 
-<!-- screenshot: the installed plugin showing as enabled -->
-<img alt="VideoExpress Scripting installed and enabled" src="" />
+<img width="1271" height="699" alt="VE_Claude_Installed" src="https://github.com/user-attachments/assets/de56e8d7-e6f8-4275-8776-b413887b46ee" />
 
 ## Updating
 
-Claude Desktop does not yet update marketplace plugins in place. When a new version is released, remove the plugin (open it in Personal plugins and choose remove or uninstall), then install it again from the marketplace. The marketplace entry itself stays; you don't need to add it again.
+Providing the **Sync automatically** option was not turned off in teh **Add marketplace** screen the skill will be updated automatically when a new version is released
 
 ## If something doesn't work
-
 - **The Plugins section is greyed out or the marketplace list is empty.** Plugins aren't available on your plan or workspace yet, or `plugins.claude.ai` isn't reachable from your network. Restart the app and try again; if it persists, use the zip install on the [Home page](Home#1-install) instead.
 - **"Marketplace sync failed."** Check the source is exactly `ratava/videoexpress-scripting-skill` with no `https://` or trailing slash.
 - **Claude in Chrome** is only needed if you want Claude to drive app.videoexpress.ai for you. Planning and prompt writing work without it.
