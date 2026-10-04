@@ -2,7 +2,7 @@
 - [Requirements & Recommendations](Requirements-and-Recommendations)
 - [Install](Home#1-install)
   - [Claude Desktop marketplace](Install-Claude-Desktop)
-  - [ChatGPT / Codex marketplace](Install-ChatGPT-Codex)
+  - [ChatGPT marketplace](Install-ChatGPT)
 - [Start methods](Home#3-choose-how-to-start)
 - [Operating modes](Home#6-generate-choose-an-operating-mode)
 - [Fixing problems](Home#7-fixing-problems)

@@ -28,11 +28,10 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 |---|---|
 | **Claude Desktop** (recommended) | Add this repo as a plugin marketplace: **Customize → Personal plugins → + → Browse plugins → Add marketplace**, enter `ratava/videoexpress-scripting-skill`, click **Sync**, then install VideoExpress Scripting. Step-by-step with screenshots: [[Install Claude Desktop]]. Updates arrive automatically while **Sync automatically** is left on. |
 | **Claude** web or mobile | Download `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) and upload it under **Customize → Skills** (turn on **Code execution and file creation** under **Settings → Capabilities** first). |
-| **ChatGPT and Codex** (recommended) | Add this repo as a plugin marketplace: **Settings → Plugins → Add → Add a Marketplace**, source `ratava/videoexpress-scripting-skill`, then install VideoExpress Scripting from the **Personal** tab. Step-by-step with screenshots: [[Install ChatGPT Codex]]. From the Codex CLI: `codex plugin marketplace add ratava/videoexpress-scripting-skill`. |
+| **ChatGPT** (recommended) | Add this repo as a plugin marketplace: **Settings → Plugins → Add → Add a Marketplace**, source `ratava/videoexpress-scripting-skill`, then install VideoExpress Scripting from the **Personal** tab. Step-by-step with screenshots: [[Install ChatGPT]]. |
 | **ChatGPT** without plugins | Upload `videoexpress-scripting-chatgpt.zip` in ChatGPT's skills settings (or paste `SKILL.md` into a Project's instructions if your plan has no skills yet). |
-| **Codex** as a plain skill | Copy `chatgpt/skills/videoexpress-scripting` into `~/.agents/skills/` or your repo's `.agents/skills/`. Invoke with `$videoexpress-scripting`. |
 
-**For the automated mode** you also need a browser-capable assistant: **Claude in Chrome** for Claude, or ChatGPT agent mode / the Codex app or Chrome extension. Planning and prompt writing work without it.
+**For the automated mode** you also need a browser-capable assistant: **Claude in Chrome** for Claude, or ChatGPT agent mode. Planning and prompt writing work without it.
 
 Start a conversation with something like *"I've got an idea for a VideoExpress video. Help me plan it."* The skill takes over from there.
 
@@ -218,7 +217,7 @@ flowchart TD
 
 ### Mode 2: Automated (Claude drives VideoExpress)
 
-Claude operates app.videoexpress.ai in your browser with **Claude in Chrome** (or an agent mode on ChatGPT/Codex). It pastes prompts exactly, sets every switch, submits the takes and manages the library and timeline. **You stay in charge of every creative choice**: Claude stops at each checkpoint with a question card, and the skill has no unattended mode by design.
+Claude operates app.videoexpress.ai in your browser with **Claude in Chrome** (or ChatGPT agent mode). It pastes prompts exactly, sets every switch, submits the takes and manages the library and timeline. **You stay in charge of every creative choice**: Claude stops at each checkpoint with a question card, and the skill has no unattended mode by design.
 
 Ask, for example: *"Open VideoExpress and generate clips 1 to 5 from my approved script, five takes each, stopping for me to pick each take."*
 

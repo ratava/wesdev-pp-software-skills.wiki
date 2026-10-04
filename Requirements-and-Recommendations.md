@@ -35,15 +35,14 @@ Plan features change often. The tables below reflect the Claude and ChatGPT pric
 
 | What you want to do | Free | Go | Plus / Pro / Business |
 |---|---|---|---|
-| Install from the plugin marketplace in ChatGPT / Codex ([walkthrough](Install-ChatGPT-Codex)) | ✅ | ✅ | ✅ |
+| Install from the plugin marketplace in ChatGPT ([walkthrough](Install-ChatGPT)) | ✅ | ✅ | ✅ |
 | Use the skill | ✅ (skills in beta) | ✅ | ✅ |
 | Let ChatGPT drive VideoExpress in the browser (agent mode) | Limited | Limited | ✅ (expanded on Pro) |
-| Codex usage | Limited | Limited | ✅ (expanded on Pro) |
 | Advanced reasoning models | ❌ | ❌ | ✅ |
 
 **On Free or Go:** you can install the plugin and use the skill, but usage limits are tight and you get the default model rather than the advanced reasoning models.
 
-**On Plus or above:** expanded Codex and agent-mode usage and the advanced reasoning models. This is the recommended setup for a full production.
+**On Plus or above:** expanded agent-mode usage and the advanced reasoning models. This is the recommended setup for a full production.
 
 ---
 
