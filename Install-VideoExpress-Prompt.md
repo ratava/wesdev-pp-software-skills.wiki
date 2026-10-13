@@ -15,18 +15,19 @@ See [Requirements and Recommendations](Requirements-and-Recommendations) for wha
 Plugins need a paid Claude plan (Pro, Max, Team or Enterprise).
 
 1. Open Claude Desktop and click **Plugins** in the left sidebar under Customize.
-2. If you already installed VideoExpress Scripting, the **VideoExpress Scripting** marketplace is in your list: skip to step 5.
-3. Otherwise choose **+ Add**, then **Add Marketplace**.
-4. Enter the source and click **Sync**:
+2. If you haven't installed VideoExpress Scripting yet, add the marketplace first: choose **+ Add**, then **Add Marketplace**, enter the source below and click **Sync**.
 
    ```
    ratava/videoexpress-scripting-skill
    ```
 
-5. Open the **VideoExpress Scripting** marketplace and click **Install** on **VideoExpress Prompt**.
-6. Start a chat and try: *"Help me write one VideoExpress clip prompt."*
+3. Open the **Discover** tab at the top of the Plugins page. **VideoExpress Prompt** is listed there (under **New plugins** when it's new, or search for "VideoExpress"), from **videoexpress-scripting-skill**.
+4. Click **+** on it to install.
+5. Start a chat and try: *"Help me write one VideoExpress clip prompt."*
 
-Updates arrive automatically while **Sync automatically** is left on. Step-by-step screenshots of the marketplace steps are on [Install in Claude Desktop](Install-Claude-Desktop).
+**Already have VideoExpress Scripting?** Updating your installed plugins doesn't add new ones from the same marketplace, so use **Discover** as above; there's no need to add the marketplace again.
+
+Once installed, updates arrive automatically while **Sync automatically** is left on. Step-by-step screenshots of the marketplace steps are on [Install in Claude Desktop](Install-Claude-Desktop).
 
 ## ChatGPT
 
