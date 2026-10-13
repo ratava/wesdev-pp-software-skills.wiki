@@ -32,6 +32,8 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 | **ChatGPT** without plugins | Upload `videoexpress-scripting-chatgpt.zip` in ChatGPT's skills settings (or paste `SKILL.md` into a Project's instructions if your plan has no skills yet). |
 | **Grok** (Grok Build) | Install with `npx skills add https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt/skills/videoexpress-scripting -a grok -g` (needs Node.js). Step-by-step: [[Install Grok]]. |
 
+**Companion skill:** VideoExpress Prompt writes a single image or clip prompt with the same rules. It installs from the same marketplace (or with `npx skills` in Grok): [[Install VideoExpress Prompt]].
+
 **For the automated mode** you also need a browser-capable assistant: **Claude in Chrome** for Claude, ChatGPT agent mode, or a browser plugin in Grok Build. Planning and prompt writing work without it.
 
 Start a conversation with something like *"I've got an idea for a VideoExpress video. Help me plan it."* The skill takes over from there.
