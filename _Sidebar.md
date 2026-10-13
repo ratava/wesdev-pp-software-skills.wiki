@@ -3,7 +3,7 @@
 - [Install](Home#1-install)
   - [Claude Desktop marketplace](Install-Claude-Desktop)
   - [ChatGPT marketplace](Install-ChatGPT)
-  - [Grok Build](Install-Grok)
+  - [Grok](Install-Grok)
   - [VideoExpress Prompt (companion skill)](Install-VideoExpress-Prompt)
 - [Start methods](Home#3-choose-how-to-start)
 - [Operating modes](Home#6-generate-choose-an-operating-mode)

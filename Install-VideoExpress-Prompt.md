@@ -6,7 +6,7 @@ It installs from the same place as VideoExpress Scripting. Pick your platform:
 
 - [Claude Desktop](#claude-desktop)
 - [ChatGPT](#chatgpt)
-- [Grok (Grok Build)](#grok-grok-build)
+- [Grok](#grok)
 
 See [Requirements and Recommendations](Requirements-and-Recommendations) for what each platform needs.
 
@@ -38,18 +38,20 @@ Updates arrive automatically while **Sync automatically** is left on. Step-by-st
 
 Screenshots of the marketplace steps are on [Install in ChatGPT](Install-ChatGPT).
 
-## Grok (Grok Build)
+## Grok
 
-The skill runs in **Grok Build**, xAI's agent CLI, not the Grok chat app. You need Node.js, and Grok Build set up as on [Install in Grok](Install-Grok).
+Grok skills are available on the free trial and paid plans only. Grok installs the skill itself from GitHub; nothing needs installing on your computer.
 
-1. Install VideoExpress Prompt for all your projects:
+1. Start a chat with Grok and paste:
 
    ```
-   npx skills add https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt-prompt/skills/videoexpress-prompt -a grok -g
+   Install this skill into my skill library from GitHub. The link is one skill folder (SKILL.md plus its references folder); install only this folder:
+   https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt-prompt/skills/videoexpress-prompt
    ```
 
-   Use the full folder URL: the repo name on its own installs a different build.
+   Use this folder link, not the repo's home page: the repo also holds a Claude build with the same name.
 
-2. Start Grok Build with `grok` and try: *"Help me write one VideoExpress clip prompt."*
+2. When Grok asks whether it should check for updates regularly, answer **yes**.
+3. Start a new chat and try: *"Help me write one VideoExpress clip prompt."*
 
-To update, run the same command again.
+Working in the local Grok Build CLI instead? See [Install in Grok](Install-Grok#local-grok-build-cli).

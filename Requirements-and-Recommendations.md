@@ -48,9 +48,9 @@ Plan features change often. The tables below reflect the Claude and ChatGPT pric
 
 ## Grok
 
-The skill runs in **Grok Build**, xAI's agent CLI, not in the Grok chat app. Grok Build needs an xAI sign-in on a Grok plan or an xAI API key; what each plan includes has changed several times since launch, so check [x.ai/build](https://x.ai/build) before you start. The install command also needs **Node.js** ([walkthrough](Install-Grok)).
+Grok skills are available on the **free trial and paid plans only**. Grok installs the skill itself from its GitHub folder link, so nothing is installed on your computer ([walkthrough](Install-Grok)).
 
-Browser control comes from a Grok Build browser plugin (for example Chrome DevTools). Without one you use the manual operating mode.
+Letting Grok drive VideoExpress needs browser control. Where your Grok can't control a browser, use the manual operating mode: Grok writes the prompts and you paste them into VideoExpress.
 
 ---
 

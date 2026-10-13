@@ -1,45 +1,40 @@
-# Install in Grok (Grok Build)
+# Install in Grok
 
-**Before you start:** the skill runs in **Grok Build**, xAI's agent CLI, not in the Grok chat app. Grok Build needs an xAI sign-in on a Grok plan, or an xAI API key, and plans and limits change often, so check [x.ai/build](https://x.ai/build) for the current requirements. You also need **Node.js** for the `npx` install command. See [Requirements and Recommendations](Requirements-and-Recommendations).
+**Before you start:** Grok skills are available on the **free trial and paid plans only**. See [Requirements and Recommendations](Requirements-and-Recommendations).
 
-Grok uses the same platform-neutral build as ChatGPT. You install it with the open-source [skills CLI](https://github.com/vercel-labs/skills), pointed at the skill's own folder.
+Grok installs the skills itself, straight from GitHub into your skill library. Nothing needs installing on your computer.
 
-1. Install Grok Build if you don't have it. In Windows PowerShell:
-
-   ```
-   irm https://x.ai/cli/install.ps1 | iex
-   ```
-
-   On macOS or Linux:
+1. Start a chat with Grok and paste this message:
 
    ```
-   curl -fsSL https://x.ai/cli/install.sh | bash
+   Install these two skills into my skill library from GitHub. Each link is one skill folder (SKILL.md plus its references folder); install only these two folders:
+   https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt/skills/videoexpress-scripting
+   https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt-prompt/skills/videoexpress-prompt
    ```
 
-   Check it worked with `grok --version`. The first time you run `grok` it opens a browser so you can sign in.
+   The first is **VideoExpress Scripting**. The second is the companion skill, **VideoExpress Prompt**, a step-by-step wizard for one image or clip prompt; leave its line out if you don't want it.
 
-2. Install VideoExpress Scripting for all your projects:
+   **Use these folder links, not the repo's home page.** The repo holds a separate build of each skill worded for Claude, with the same names.
 
-   ```
-   npx skills add https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt/skills/videoexpress-scripting -a grok -g
-   ```
+2. When Grok asks whether it should check for updates regularly, answer **yes**. That keeps the skills current when a new version is released.
 
-   `-g` installs to `~/.grok/skills/`. Leave it off to install into the current folder's `.grok/skills/` only.
-
-   **Use the full folder URL above.** `npx skills add ratava/videoexpress-scripting-skill` on its own installs the Claude build, which is worded for Claude.
-
-3. Optional: install the sister skill, **VideoExpress Prompt**, a step-by-step wizard for one image or clip prompt:
-
-   ```
-   npx skills add https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt-prompt/skills/videoexpress-prompt -a grok -g
-   ```
-
-4. Start Grok Build with `grok` and try *"I've got an idea for a VideoExpress video. Help me plan it."*
+3. Start a new chat and try *"I've got an idea for a VideoExpress video. Help me plan it."*
 
 ## Updating
 
-Run the same `npx skills add` command again to replace the installed copy with the latest version.
+With regular checks on, Grok picks up new versions itself. To update straight away, ask Grok to reinstall the two skills from the same links.
+
+## Local Grok Build CLI
+
+If you work in **Grok Build**, xAI's agent CLI, on your own computer, you can install the skills there instead with the open-source [skills CLI](https://github.com/vercel-labs/skills) (needs Node.js). Skills installed this way are only seen by Grok Build on that computer, not by the Grok app.
+
+```
+npx skills add https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt/skills/videoexpress-scripting -a grok -g
+npx skills add https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt-prompt/skills/videoexpress-prompt -a grok -g
+```
+
+`-g` installs to `~/.grok/skills/`; leave it off to install into the current folder's `.grok/skills/` only. To update, run the same commands again.
 
 ## Letting Grok drive VideoExpress
 
-Grok Build controls a browser through a plugin (for example Chrome DevTools), not the core CLI. Install one if you want the automated or shared [operating modes](Home#6-generate-choose-an-operating-mode); without it you paste the prompts into VideoExpress yourself. Grok still stops at every checkpoint for you to pick images and takes.
+The automated and shared [operating modes](Home#6-generate-choose-an-operating-mode) need an assistant that can control a browser. In Grok Build that comes from a browser plugin (for example Chrome DevTools). Where your Grok can't control a browser, use the manual mode: Grok plans and writes every prompt, and you paste them into VideoExpress yourself.
