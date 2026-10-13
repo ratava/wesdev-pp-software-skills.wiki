@@ -3,6 +3,7 @@
 - [Install](Home#1-install)
   - [Claude Desktop marketplace](Install-Claude-Desktop)
   - [ChatGPT marketplace](Install-ChatGPT)
+  - [Grok Build](Install-Grok)
 - [Start methods](Home#3-choose-how-to-start)
 - [Operating modes](Home#6-generate-choose-an-operating-mode)
 - [Fixing problems](Home#7-fixing-problems)

@@ -1,6 +1,6 @@
 # Requirements and Recommendations
 
-Read this before you [install](Home#1-install). It covers what you need to run the VideoExpress Scripting skill in Claude Desktop and ChatGPT, and what we recommend for the best results.
+Read this before you [install](Home#1-install). It covers what you need to run the VideoExpress Scripting skill in Claude Desktop, ChatGPT and Grok, and what we recommend for the best results.
 
 **Short version:** a paid AI plan is not strictly required to use the skill, but a full production (a long script, many prompts, and browser control) can use up a free plan's limits quickly, and the more capable models on paid plans write noticeably better scripts and prompts. **We recommend a paid plan with access to the most capable models.**
 
@@ -11,7 +11,7 @@ Plan features change often. The tables below reflect the Claude and ChatGPT pric
 ## What everyone needs
 
 - **A VideoExpress account** ([app.videoexpress.ai](https://app.videoexpress.ai)) with credits for image and video generation. The skill writes the prompts; VideoExpress renders them.
-- **One AI assistant** from the options below: Claude or ChatGPT.
+- **One AI assistant** from the options below: Claude, ChatGPT or Grok.
 - **A desktop or laptop** if you want to install from the plugin marketplace or have the assistant drive VideoExpress in the browser. Planning and prompt writing also work on web and mobile.
 
 ---
@@ -43,6 +43,14 @@ Plan features change often. The tables below reflect the Claude and ChatGPT pric
 **On Free or Go:** you can install the plugin and use the skill, but usage limits are tight and you get the default model rather than the advanced reasoning models.
 
 **On Plus or above:** expanded agent-mode usage and the advanced reasoning models. This is the recommended setup for a full production.
+
+---
+
+## Grok
+
+The skill runs in **Grok Build**, xAI's agent CLI, not in the Grok chat app. Grok Build needs an xAI sign-in on a Grok plan or an xAI API key; what each plan includes has changed several times since launch, so check [x.ai/build](https://x.ai/build) before you start. The install command also needs **Node.js** ([walkthrough](Install-Grok)).
+
+Browser control comes from a Grok Build browser plugin (for example Chrome DevTools). Without one you use the manual operating mode.
 
 ---
 
