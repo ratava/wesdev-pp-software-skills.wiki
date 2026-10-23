@@ -1,4 +1,6 @@
 **[Home: How-To](Home)**
+- 🎓 [Getting Started video](https://youtu.be/m2EIdxODc9w)
+
 - [Requirements & Recommendations](Requirements-and-Recommendations)
 - [Install](Home#1-install)
   - [Claude Desktop marketplace](Install-Claude-Desktop)

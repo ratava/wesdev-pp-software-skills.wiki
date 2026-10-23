@@ -2,6 +2,8 @@
 
 The visual catalogue of every Creative mode style the skill supports: each page has a ten-second demo clip, the medium phrase, the video style anchor, the stability line and the guards that made it hold.
 
+▶ **Watch in the Getting Started video:** [Picking a style (5:48)](https://youtu.be/m2EIdxODc9w?t=348)
+
 **See all styles:**
 - 🎬 [Existing presets reel](https://youtu.be/FGaEioxNt3Y): the VideoExpress Create Mode presets
 - 🎬 [v2.2 new styles reel](https://youtu.be/HKx2000WEyc): every style added in v2.2

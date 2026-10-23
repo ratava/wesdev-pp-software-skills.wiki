@@ -1,5 +1,7 @@
 # Install via marketplace in ChatGPT
 
+▶ **Watch in the Getting Started video:** [Install in ChatGPT (4:18)](https://youtu.be/m2EIdxODc9w?t=258)
+
 **Before you start:** plugins install on every ChatGPT plan, including Free, but usage limits and model quality differ a lot between plans. See [Requirements and Recommendations](Requirements-and-Recommendations).
 
 1. In ChatGPT click on your user icon in the bottom left and go to Settings -> Plugins (under Integrations) 

@@ -1,5 +1,7 @@
 # Requirements and Recommendations
 
+▶ **Watch in the Getting Started video:** [Before you install (2:21)](https://youtu.be/m2EIdxODc9w?t=141)
+
 Read this before you [install](Home#1-install). It covers what you need to run the VideoExpress Scripting skill in Claude Desktop, ChatGPT and Grok, and what we recommend for the best results.
 
 **Short version:** a paid AI plan is not strictly required to use the skill, but a full production (a long script, many prompts, and browser control) can use up a free plan's limits quickly, and the more capable models on paid plans write noticeably better scripts and prompts. **We recommend a paid plan with access to the most capable models.**
@@ -10,7 +12,7 @@ Plan features change often. The tables below reflect the Claude and ChatGPT pric
 
 ## What everyone needs
 
-- **A VideoExpress account** ([app.videoexpress.ai](https://app.videoexpress.ai)) with credits for image and video generation. The skill writes the prompts; VideoExpress renders them.
+- **VideoExpress** ([app.videoexpress.ai](https://app.videoexpress.ai)), a one-time purchase, for image and video generation. The skill writes the prompts; VideoExpress renders them.
 - **One AI assistant** from the options below: Claude, ChatGPT or Grok.
 - **A desktop or laptop** if you want to install from the plugin marketplace or have the assistant drive VideoExpress in the browser. Planning and prompt writing also work on web and mobile.
 
@@ -27,7 +29,7 @@ Plan features change often. The tables below reflect the Claude and ChatGPT pric
 
 **On Free:** turn on **Code execution and file creation** under **Settings → Capabilities**, then upload `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) under **Customize → Skills**. You can plan, write the script and get every prompt; you paste the prompts into VideoExpress yourself (the manual operating mode).
 
-**On a paid plan:** install from the marketplace in Claude Desktop so the skill appears as a plugin, and add the [Claude in Chrome](https://chromewebstore.google.com/detail/fcoeoabgfenejglbffodgkkbkcdhcgfn) extension if you want the automated or shared operating modes.
+**On a paid plan:** install from the marketplace in Claude Desktop so the skill appears as a plugin, and add the [Claude in Chrome](https://chromewebstore.google.com/detail/fcoeoabgfenejglbffodgkkbkcdhcgfn) extension if you want the assisted or automatic operating modes.
 
 ---
 
@@ -68,9 +70,9 @@ The skill relies on the model following a lot of detailed rules at once: pasting
 
 - write shorter, less specific scripts and prompts, with less of the detail VideoExpress needs to keep characters, outfits and locations consistent;
 - are less aware of how the video environment reacts to a change, for example that a fix to one clip's ending changes the chain frame for the next, or that a new noun in a prompt is likely to appear on screen;
-- are more likely to drop a rule in a long prompt, such as quoting dialogue twice or leaving a camera move without a destination, which costs you VideoExpress credits on takes that fail.
+- are more likely to drop a rule in a long prompt, such as quoting dialogue twice or leaving a camera move without a destination, which costs you time on takes that fail.
 
-The more capable models on paid plans hold more of the project in mind and catch these knock-on effects before you spend credits on them.
+The more capable models on paid plans hold more of the project in mind and catch these knock-on effects before you spend takes on them.
 
 ---
 
@@ -81,6 +83,6 @@ The more capable models on paid plans hold more of the project in mind and catch
 | **Claude** | Free plan, skill uploaded as a zip, manual mode | Pro or above, installed from the marketplace in Claude Desktop, with Claude in Chrome |
 | **ChatGPT** | Free plan, plugin installed from the marketplace, manual mode | Plus or above, plugin installed from the marketplace, agent mode for browser control |
 | **Model** | Whatever your plan defaults to | The most capable model your plan offers |
-| **VideoExpress** | Enough credits for the clips you plan | Extra credits for development tests and re-rolls |
+| **VideoExpress** | A VideoExpress purchase | Time for development tests and re-rolls |
 
 Next: [install the skill](Home#1-install).

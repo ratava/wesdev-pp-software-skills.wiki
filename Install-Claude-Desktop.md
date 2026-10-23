@@ -1,5 +1,7 @@
 # Install via marketplace in Claude Desktop
 
+▶ **Watch in the Getting Started video:** [Install in Claude Desktop (3:24)](https://youtu.be/m2EIdxODc9w?t=204)
+
 Claude Desktop can add this repo as a **personal plugin marketplace** and install the VideoExpress Scripting skill from it. You only do the marketplace step once; after that the skill appears in the plugin list like any other.
 
 **Before you start:** you need the Claude Desktop app (Windows or macOS) on a **paid Claude plan** (Pro, Max, Team or Enterprise), because plugins aren't available on Free. On Free, upload the zip instead; see [Requirements and Recommendations](Requirements-and-Recommendations). The marketplace is public, so no GitHub sign-in is needed.

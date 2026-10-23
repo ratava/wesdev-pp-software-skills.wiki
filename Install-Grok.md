@@ -1,5 +1,7 @@
 # Install in Grok
 
+▶ **Watch in the Getting Started video:** [Install in Grok (4:50)](https://youtu.be/m2EIdxODc9w?t=290)
+
 **Before you start:** Grok skills are available on the **free trial and paid plans only**. See [Requirements and Recommendations](Requirements-and-Recommendations).
 
 Grok installs the skills itself, straight from GitHub into your skill library. Nothing needs installing on your computer.
@@ -37,4 +39,4 @@ npx skills add https://github.com/ratava/videoexpress-scripting-skill/tree/main/
 
 ## Letting Grok drive VideoExpress
 
-The automated and shared [operating modes](Home#6-generate-choose-an-operating-mode) need an assistant that can control a browser. In Grok Build that comes from a browser plugin (for example Chrome DevTools). Where your Grok can't control a browser, use the manual mode: Grok plans and writes every prompt, and you paste them into VideoExpress yourself.
+The assisted and automatic [operating modes](Home#6-generate-choose-an-operating-mode) need an assistant that can control a browser. In Grok Build that comes from a browser plugin (for example Chrome DevTools). Where your Grok can't control a browser, use the manual mode: Grok plans and writes every prompt, and you paste them into VideoExpress yourself.

@@ -4,6 +4,8 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 
 **See all styles:** 🎬 [Existing presets reel](https://youtu.be/FGaEioxNt3Y) · 🎬 [v2.2 new styles reel](https://youtu.be/HKx2000WEyc) · 📺 [Full playlist](https://www.youtube.com/playlist?list=PLGPXytdy02o0) · 📚 [Style catalogue](Styles)
 
+🎓 **New here?** Watch [Getting Started with the VideoExpress Scripting Skill](https://youtu.be/m2EIdxODc9w) (10 min): install, your first project, the prompt pack and browser control.
+
 ## Contents
 
 - [Requirements and Recommendations](Requirements-and-Recommendations) (read first)
@@ -16,11 +18,13 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 7. [Fixing problems](#7-fixing-problems)
 8. [Finish and export](#8-finish-and-export)
 9. [Quick tasks without a full project](#9-quick-tasks-without-a-full-project)
-10. [Tips that save credits](#10-tips-that-save-credits)
+10. [Tips that save takes](#10-tips-that-save-takes)
 
 ---
 
 ## 1. Install
+
+▶ **Watch in the Getting Started video:** [Installing (3:20)](https://youtu.be/m2EIdxODc9w?t=200)
 
 > **Before you install:** check [[Requirements and Recommendations]]. A paid plan isn't strictly required, but a full production with browser control can exhaust a free plan's limits, and paid models write more detailed, better-informed prompts.
 
@@ -34,7 +38,7 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 
 **Companion skill:** VideoExpress Prompt writes a single image or clip prompt with the same rules. It installs from the same marketplace (or by asking Grok to install it): [[Install VideoExpress Prompt]].
 
-**For the automated mode** you also need a browser-capable assistant: **Claude in Chrome** for Claude, ChatGPT agent mode, or, for Grok, a browser plugin in Grok Build. Planning and prompt writing work without it.
+**For the assisted and automatic modes** you also need a browser-capable assistant: **Claude in Chrome** for Claude, ChatGPT agent mode, or, for Grok, a browser plugin in Grok Build. Planning and prompt writing work without it.
 
 Start a conversation with something like *"I've got an idea for a VideoExpress video. Help me plan it."* The skill takes over from there.
 
@@ -54,8 +58,8 @@ flowchart TD
     G --> H["Prompt pack: start images + multishot prompt per clip"]
     H --> I{"Who operates VideoExpress?"}
     I -- "You" --> J["Manual mode: paste prompts, pick takes"]
-    I -- "Claude / agent" --> K["Automated mode: Claude drives, you approve"]
-    I -- "Both" --> L["Shared mode: split the work"]
+    I -- "Claude, you pick" --> K["Assisted mode: Claude drives, you approve every take"]
+    I -- "Claude picks" --> L["Automatic mode: one take, Claude reviews it, re-rolls if it fails"]
     J --> M["Review takes"]
     K --> M
     L --> M
@@ -74,6 +78,8 @@ Every arrow that crosses a sign-off is a gate: nothing is generated until you ha
 ---
 
 ## 3. Choose how to start
+
+▶ **Watch in the Getting Started video:** [Getting started (5:20)](https://youtu.be/m2EIdxODc9w?t=320)
 
 The skill opens with one question card: **"How do you want to start?"** Each answer takes a different route into the same production pipeline.
 
@@ -140,7 +146,7 @@ flowchart LR
     B --> C["Characters and world: cast, Consistent Character, designs, references, locations, props"]
     C --> D["Sound and dialogue: production sound, music, lip-sync method, narration, voices"]
     D --> E["Script: who writes, structure, transitions"]
-    E --> F["Logistics: credit budget, takes per clip, who operates VE, chaining, editing, review cadence"]
+    E --> F["Logistics: generation budget, takes per clip, who operates VE, chaining, editing, review cadence"]
 ```
 
 **Art style.** Claude offers three styles that suit the concept, each with strengths and risks. All 43 supported styles, with demo clips, are in the [style catalogue](Styles).
@@ -154,6 +160,8 @@ flowchart LR
 ---
 
 ## 5. Bible and prompt pack
+
+▶ **Watch in the Getting Started video:** [The prompt pack (6:16)](https://youtu.be/m2EIdxODc9w?t=376)
 
 The **Core Bible** holds the locked text that every prompt reuses word for word: the style anchor and style line, character and outfit blocks, location blocks, props and effects, voices, the sound palette, and the fixed left/right layout for multi-character scenes.
 
@@ -182,6 +190,8 @@ Chaining gives smoother continuity but drift accumulates; fresh start images giv
 ---
 
 ## 6. Generate: choose an operating mode
+
+▶ **Watch in the Getting Started video:** [Making the clips (6:52)](https://youtu.be/m2EIdxODc9w?t=412)
 
 ### VideoExpress settings (every mode)
 
@@ -218,9 +228,11 @@ flowchart TD
     J -- "no, fresh" --> B
 ```
 
-### Mode 2: Automated (Claude drives VideoExpress)
+### Mode 2: Assisted (Claude drives, you approve)
 
-Claude operates app.videoexpress.ai in your browser with **Claude in Chrome** (or ChatGPT agent mode). It pastes prompts exactly, sets every switch, submits the takes and manages the library and timeline. **You stay in charge of every creative choice**: Claude stops at each checkpoint with a question card, and the skill has no unattended mode by design.
+▶ **Watch in the Getting Started video:** [Letting Claude drive (7:33)](https://youtu.be/m2EIdxODc9w?t=453)
+
+Claude operates app.videoexpress.ai in your browser with **Claude in Chrome** (or ChatGPT agent mode). It pastes prompts exactly, sets every switch, submits the takes and manages the library and timeline. **You stay in charge of every creative choice**: Claude stops at each checkpoint with a question card. To hand the take picks to Claude as well, use the automatic mode.
 
 Ask, for example: *"Open VideoExpress and generate clips 1 to 5 from my approved script, five takes each, stopping for me to pick each take."*
 
@@ -265,9 +277,15 @@ Why it pauses between submit and review: renders take minutes and the assistant 
 
 **Recovery** is built in: after a page reload Claude reopens the saved project and checks the timeline count; if the window shrinks or a tab changes, it stops and asks; if you fixed something yourself, it carries on from your state.
 
-### Mode 3: Shared
+### Mode 3: Automatic (Claude drives and picks)
 
-Split the work however suits you, for example Claude generates start images and submits takes while you review and assemble the timeline. Claude never undoes changes you make in the same tabs; it reports what it finds and asks.
+▶ **Watch in the Getting Started video:** [Clip review (8:05)](https://youtu.be/m2EIdxODc9w?t=485)
+
+The same session setup and per-clip cycle as the assisted mode, but you hand the take picks to Claude. Claude submits one take per clip, runs a **Clip review** on it when it finishes (twelve frames from start to end and a spectrogram of the soundtrack, checked against the prompt beat by beat), keeps the take if it matches, and re-rolls it if it fails. You review the finished timeline.
+
+Ask, for example: *"Generate clips 1 to 8 from my approved script, one take each. Review each take yourself and re-roll any that fail."*
+
+The review sees sampled frames, not motion, and doesn't check lip-sync, so watch the result before you export. You can take back any pick at any point, and you can work in the same tabs: Claude never undoes changes you make; it reports what it finds and asks.
 
 ### Dialogue clips
 
@@ -282,6 +300,8 @@ Two speakers per clip, maximum. In clips without dialogue, mouths stay closed or
 ---
 
 ## 7. Fixing problems
+
+▶ **Watch in the Getting Started video:** [When a take goes wrong (7:15)](https://youtu.be/m2EIdxODc9w?t=435)
 
 Report failures one at a time, ideally with a frame. The skill diagnoses the **mechanism**, fixes it once in the bible or rules, and sweeps every clip not yet generated.
 
@@ -331,7 +351,7 @@ For a single prompt, Claude reads only the template, the prompt rules and whiche
 
 ---
 
-## 10. Tips that save credits
+## 10. Tips that save takes
 
 - **Match the frame, not the plan.** Write each prompt against the image actually loaded.
 - **Paste bible blocks word for word**; when a start image nails the look, reuse that image prompt's wording.
