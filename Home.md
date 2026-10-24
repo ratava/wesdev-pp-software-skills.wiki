@@ -4,7 +4,7 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 
 **See all styles:** 🎬 [Existing presets reel](https://youtu.be/FGaEioxNt3Y) · 🎬 [v2.2 new styles reel](https://youtu.be/HKx2000WEyc) · 📺 [Full playlist](https://www.youtube.com/playlist?list=PLGPXytdy02o0) · 📚 [Style catalogue](Styles)
 
-🎓 **New here?** Watch [Getting Started with the VideoExpress Scripting Skill](https://youtu.be/m2EIdxODc9w) (10 min): install, your first project, the prompt pack and browser control.
+🎓 **New here?** Watch [Getting Started with the VideoExpress Scripting Skill](https://youtu.be/m2EIdxODc9w) (10 min): install, your first project, the prompt pack and browser control. Then read the [Barnaby and Pip prompt pack](https://docs.google.com/document/d/e/2PACX-1vTDNzCKQOHNPjTjPZgig9mPFnLEMBEjMwAsLVZJNaRWh3_dg46tiqwfG7WHOYhG6ldFYtUmtpaCB4sZ/pub), the complete pack behind the video's demo.
 
 ## Contents
 
@@ -163,6 +163,8 @@ flowchart LR
 
 ▶ **Watch in the Getting Started video:** [The prompt pack (6:16)](https://youtu.be/m2EIdxODc9w?t=376)
 
+📄 **A complete example:** the [Barnaby and Pip prompt pack](https://docs.google.com/document/d/e/2PACX-1vTDNzCKQOHNPjTjPZgig9mPFnLEMBEjMwAsLVZJNaRWh3_dg46tiqwfG7WHOYhG6ldFYtUmtpaCB4sZ/pub): the brief, bible blocks, every start-image and video prompt for a ten-clip story, with the images they produced.
+
 The **Core Bible** holds the locked text that every prompt reuses word for word: the style anchor and style line, character and outfit blocks, location blocks, props and effects, voices, the sound palette, and the fixed left/right layout for multi-character scenes.
 
 The **prompt pack** is a living document:
@@ -281,7 +283,7 @@ Why it pauses between submit and review: renders take minutes and the assistant 
 
 ▶ **Watch in the Getting Started video:** [Clip review (8:05)](https://youtu.be/m2EIdxODc9w?t=485)
 
-The same session setup and per-clip cycle as the assisted mode, but you hand the take picks to Claude. Claude submits one take per clip, runs a **Clip review** on it when it finishes (twelve frames from start to end and a spectrogram of the soundtrack, checked against the prompt beat by beat), keeps the take if it matches, and re-rolls it if it fails. You review the finished timeline.
+The same session setup and per-clip cycle as the assisted mode, but you hand the take picks to Claude. Claude submits one take per clip, runs a **Clip review** on it when it finishes (twelve frames from start to end and a spectrogram of the soundtrack, checked against the prompt beat by beat), keeps the take if it matches, and re-rolls it if it fails. You review the finished timeline. The Barnaby and Pip demo in the video was made this way; its full [prompt pack](https://docs.google.com/document/d/e/2PACX-1vTDNzCKQOHNPjTjPZgig9mPFnLEMBEjMwAsLVZJNaRWh3_dg46tiqwfG7WHOYhG6ldFYtUmtpaCB4sZ/pub) is public.
 
 Ask, for example: *"Generate clips 1 to 8 from my approved script, one take each. Review each take yourself and re-roll any that fail."*
 
