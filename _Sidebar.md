@@ -10,6 +10,7 @@
 - [Start methods](Home#3-choose-how-to-start)
 - [Operating modes](Home#6-generate-choose-an-operating-mode)
 - [Fixing problems](Home#7-fixing-problems)
+- 💬 [Support & community chat](Support)
 
 **[Style catalogue](Styles)**
 

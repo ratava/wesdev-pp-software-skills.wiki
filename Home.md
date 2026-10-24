@@ -6,6 +6,8 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 
 🎓 **New here?** Watch [Getting Started with the VideoExpress Scripting Skill](https://youtu.be/m2EIdxODc9w) (10 min): install, your first project, the prompt pack and browser control. Then read the [Barnaby and Pip prompt pack](https://docs.google.com/document/d/e/2PACX-1vTDNzCKQOHNPjTjPZgig9mPFnLEMBEjMwAsLVZJNaRWh3_dg46tiqwfG7WHOYhG6ldFYtUmtpaCB4sZ/pub), the complete pack behind the video's demo.
 
+💬 **Need help?** Join the [community chat](https://m.me/ch/p3Ct4_m0slYtKCdB/) on Facebook Messenger, or see [[Support]].
+
 ## Contents
 
 - [Requirements and Recommendations](Requirements-and-Recommendations) (read first)
