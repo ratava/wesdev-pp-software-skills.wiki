@@ -7,6 +7,7 @@ It installs from the same place as VideoExpress Scripting. Pick your platform:
 - [Claude Desktop](#claude-desktop)
 - [ChatGPT](#chatgpt)
 - [Grok](#grok)
+- [Gemini](#gemini)
 
 See [Requirements and Recommendations](Requirements-and-Recommendations) for what each platform needs.
 
@@ -56,3 +57,19 @@ Grok skills are available on the free trial and paid plans only. Grok installs t
 3. Start a new chat and try: *"Help me write one VideoExpress clip prompt."*
 
 Working in the local Grok Build CLI instead? See [Install in Grok](Install-Grok#local-grok-build-cli).
+
+## Gemini
+
+Gemini skills need you to be 18 or over, signed in, with Keep Activity on.
+
+1. Download `videoexpress-prompt-chatgpt.zip` from the [latest release](https://github.com/ratava/videoexpress-scripting-skill/releases/latest) and **unzip it**. Upload the `videoexpress-prompt` folder inside it, not the zip: Gemini needs `SKILL.md` at the top of what you upload.
+2. At [gemini.google.com](https://gemini.google.com) or in the Gemini app on Mac, open **Customize → Skills**, click **Create → Upload**, select the folder and click **Create**.
+3. Start a new chat and try: *"Help me write one VideoExpress clip prompt."*
+
+In Gemini CLI instead:
+
+```
+gemini skills install https://github.com/ratava/videoexpress-scripting-skill.git --path chatgpt-prompt/skills/videoexpress-prompt
+```
+
+Updating, and step-by-step detail: [Install in Gemini](Install-Gemini).

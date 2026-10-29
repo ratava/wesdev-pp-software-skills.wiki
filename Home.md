@@ -37,10 +37,11 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 | **ChatGPT** (recommended) | Add this repo as a plugin marketplace: **Settings → Plugins → Add → Add a Marketplace**, source `ratava/videoexpress-scripting-skill`, then install VideoExpress Scripting from the **Personal** tab. Step-by-step with screenshots: [[Install ChatGPT]]. |
 | **ChatGPT** without plugins | Upload `videoexpress-scripting-chatgpt.zip` in ChatGPT's skills settings (or paste `SKILL.md` into a Project's instructions if your plan has no skills yet). |
 | **Grok** | Ask Grok to install the skill from its GitHub folder link (free trial and paid plans only); answer yes to regular update checks. Paste-ready message and steps: [[Install Grok]]. |
+| **Gemini** | Unzip `videoexpress-scripting-chatgpt.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) and upload the `videoexpress-scripting` folder under **Customize → Skills → Create → Upload** at gemini.google.com or in the Mac app, or install it in Gemini CLI with one command. Steps: [[Install Gemini]]. |
 
-**Companion skill:** VideoExpress Prompt writes a single image or clip prompt with the same rules. It installs from the same marketplace (or by asking Grok to install it): [[Install VideoExpress Prompt]].
+**Companion skill:** VideoExpress Prompt writes a single image or clip prompt with the same rules. It installs from the same marketplace (or by asking Grok to install it, or the same way in Gemini): [[Install VideoExpress Prompt]].
 
-**For the assisted and automatic modes** you also need a browser-capable assistant: **Claude in Chrome** for Claude, ChatGPT agent mode, or, for Grok, a browser plugin in Grok Build. Planning and prompt writing work without it.
+**For the assisted and automatic modes** you also need a browser-capable assistant: **Claude in Chrome** for Claude, ChatGPT agent mode, or, for Grok and Gemini, a browser plugin in Grok Build or Gemini CLI. Planning and prompt writing work without it.
 
 Start a conversation with something like *"I've got an idea for a VideoExpress video. Help me plan it."* The skill takes over from there.
 

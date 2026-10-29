@@ -2,7 +2,7 @@
 
 ▶ **Watch in the Getting Started video:** [Before you install (2:21)](https://youtu.be/m2EIdxODc9w?t=141)
 
-Read this before you [install](Home#1-install). It covers what you need to run the VideoExpress Scripting skill in Claude Desktop, ChatGPT and Grok, and what we recommend for the best results.
+Read this before you [install](Home#1-install). It covers what you need to run the VideoExpress Scripting skill in Claude Desktop, ChatGPT, Grok and Gemini, and what we recommend for the best results.
 
 **Short version:** a paid AI plan is not strictly required to use the skill, but a full production (a long script, many prompts, and browser control) can use up a free plan's limits quickly, and the more capable models on paid plans write noticeably better scripts and prompts. **We recommend a paid plan with access to the most capable models.**
 
@@ -13,7 +13,7 @@ Plan features change often. The tables below reflect the Claude and ChatGPT pric
 ## What everyone needs
 
 - **VideoExpress** ([app.videoexpress.ai](https://app.videoexpress.ai)), a one-time purchase, for image and video generation. The skill writes the prompts; VideoExpress renders them.
-- **One AI assistant** from the options below: Claude, ChatGPT or Grok.
+- **One AI assistant** from the options below: Claude, ChatGPT, Grok or Gemini.
 - **A desktop or laptop** if you want to install from the plugin marketplace or have the assistant drive VideoExpress in the browser. Planning and prompt writing also work on web and mobile.
 
 ---
@@ -53,6 +53,14 @@ Plan features change often. The tables below reflect the Claude and ChatGPT pric
 Grok skills are available on the **free trial and paid plans only**. Grok installs the skill itself from its GitHub folder link, so nothing is installed on your computer ([walkthrough](Install-Grok)).
 
 Letting Grok drive VideoExpress needs browser control. Where your Grok can't control a browser, use the manual operating mode: Grok writes the prompts and you paste them into VideoExpress.
+
+---
+
+## Gemini
+
+Gemini skills need you to be **18 or over**, signed in, with **Keep Activity** turned on; work and school accounts may not have them yet. In the Gemini app (gemini.google.com or the Mac app) you upload the unzipped skill folder under **Customize → Skills**; the app doesn't update it from GitHub, so you re-upload after each release. Gemini CLI installs it from GitHub with one command ([walkthrough](Install-Gemini)).
+
+Letting Gemini drive VideoExpress needs browser control, for example a browser MCP server in Gemini CLI. Where your Gemini can't control a browser, use the manual operating mode: Gemini writes the prompts and you paste them into VideoExpress.
 
 ---
 
