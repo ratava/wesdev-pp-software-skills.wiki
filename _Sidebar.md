@@ -7,6 +7,7 @@
   - [ChatGPT marketplace](Install-ChatGPT)
   - [Grok](Install-Grok)
   - [Gemini](Install-Gemini)
+  - [DeepSeek](Install-DeepSeek)
   - [VideoExpress Prompt (companion skill)](Install-VideoExpress-Prompt)
 - [Start methods](Home#3-choose-how-to-start)
 - [Operating modes](Home#6-generate-choose-an-operating-mode)

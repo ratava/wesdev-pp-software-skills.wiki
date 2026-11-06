@@ -9,7 +9,7 @@ The visual catalogue of every Creative mode style the skill supports: each page 
 - 🎬 [v2.2 new styles reel](https://youtu.be/HKx2000WEyc): every style added in v2.2
 - 📺 [Full playlist](https://www.youtube.com/playlist?list=PLGPXytdy02o0)
 
-Repository: https://github.com/ratava/videoexpress-scripting-skill · Style index in the skill: [`references/styles/README.md`](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/videoexpress-scripting/references/styles/README.md)
+Repository: https://github.com/ratava/videoexpress-scripting-skill · Style index in the skill: [`references/styles/README.md`](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md)
 
 ## Existing styles (11)
 
@@ -72,6 +72,53 @@ Repository: https://github.com/ratava/videoexpress-scripting-skill · Style inde
 | [Anime: Shōnen Action](Anime-Shonen-Action) | thick line, speed lines, one fast beat | [▶ Watch](https://youtu.be/9RIUV06uVfA) |
 | [Anime: Cyberpunk 90s Cel](Anime-Cyberpunk-90s-Cel) | muted teal, rain, dense painted city | [▶ Watch](https://youtu.be/SaFG80NfwnA) |
 | [Anime: Mecha](Anime-Mecha) | hard-surface cel, hangar | [▶ Watch](https://youtu.be/V5gI8FeqX8Q) |
+
+## New in v2.4 and v2.5 (2)
+
+| Style | Fits | Demo |
+|---|---|---|
+| [Anime: Shōnen Cyberpunk](Anime-Shonen-Cyberpunk) | shōnen line and action, cybernetic characters, one hot accent | [▶ Watch](https://youtu.be/Ot1HSFAVcWc) |
+| [Graffiti](Graffiti) | aerosol spray-paint toon, caricatures, street mural | [▶ Watch](https://youtu.be/TmdnLbbsFBw) |
+
+## New in v2.6 (22)
+
+### Styles
+| Style | Fits | Demo |
+|---|---|---|
+| [Greyscale Airbrush](Greyscale-Airbrush) | black-and-white fashion illustration, plain backdrop | [▶ Watch](https://youtu.be/KOdhYT8EeR0) |
+| [Steampunk](Steampunk) | painted Victorian-industrial adventure, brass and gaslight | [▶ Watch](https://youtu.be/_ojvHSyr-_w) |
+| [Flat Vector Explainer](Flat-Vector-Explainer) | clean flat-colour vector art for explainer and training videos | [▶ Watch](https://youtu.be/lEUm5V1ygvA) |
+| [Marker Doodle](Marker-Doodle) | black felt-tip line and flat marker colour on white, whiteboard explainer | [▶ Watch](https://youtu.be/wOcGj7tExPU) |
+| [Modern 2D Cartoon](Modern-2D-Cartoon) | contemporary TV animation, clean line and soft cel shading | [▶ Watch](https://youtu.be/ZfPCcqy2ZnU) |
+| [Chibi](Chibi) | cute super-deformed 3D characters, vinyl-toy look | [▶ Watch](https://youtu.be/zI5xy9H-Z00) |
+| [Crayon Drawing](Crayon-Drawing) | a young child's wax-crayon drawing come to life | [▶ Watch](https://youtu.be/oQ2Dc_7H5KA) |
+| [Impressionist](Impressionist) | broken-colour oil painting, light and atmosphere | [▶ Watch](https://youtu.be/LLDiSgialXA) |
+| [Colour Comic](Colour-Comic) | bright clean-line adventure comic, even ink and flat colour | [▶ Watch](https://youtu.be/FIsdDA1hgec) |
+| [Game Cinematic](Game-Cinematic) | high-end video-game trailer CG, heroic and atmospheric | [▶ Watch](https://youtu.be/vXNy-PXOSB4) |
+| [Fantasy Painting](Fantasy-Painting) | epic fantasy book-cover art, painterly with glowing light | [▶ Watch](https://youtu.be/CUNHRwOyP8U) |
+| [Travel Poster](Travel-Poster) | vintage screen-printed travel poster, flat shapes, limited palette | [▶ Watch](https://youtu.be/d1pEZSHJK_Q) |
+| [Tilt-Shift Miniature](Tilt-Shift-Miniature) | real scenes that look like tiny scale models | [▶ Watch](https://youtu.be/GyDojR119lw) |
+| [Voxel](Voxel) | a world built from cubes, blocky game look | [▶ Watch](https://youtu.be/QcHV_d-kjTU) |
+| [Folk Art](Folk-Art) | Scandinavian decorative folk painting, dense flat florals | [▶ Watch](https://youtu.be/-SBbL7RcBUY) |
+| [Vintage Horror](Vintage-Horror) | eerie black-and-white antique photo and silent film | [▶ Watch](https://youtu.be/MkxVZotTKhA) |
+| [Stickman](Stickman) | 2D stickman story cartoon for narrated stories | [▶ Watch](https://youtu.be/AHTIJm6OkEg) |
+| [Miniature Pan](Miniature-Pan) | tilt-shift miniature with a slow Ken Burns pan and push | [▶ Watch](https://youtu.be/m5JtOLFeBYQ) |
+
+### Christmas styles
+| Style | Fits | Demo |
+|---|---|---|
+| [Christmas Diorama](Christmas-Diorama) | glossy ceramic miniature Christmas village on a fireplace mantel | [▶ Watch](https://youtu.be/Y_fldEmW3H0) |
+| [Snow Globe](Snow-Globe) | a tiny scene inside a glass globe, snow swirling | [▶ Watch](https://youtu.be/OG_R_pQfiUQ) |
+| [Gingerbread](Gingerbread) | a world baked from gingerbread, piped icing and sweets | [▶ Watch](https://youtu.be/_7G1bDKxzVQ) |
+| [Holiday Stop-Motion](Holiday-Stop-Motion) | 1960s TV Christmas special, felt-and-wood puppets | [▶ Watch](https://youtu.be/qdjlp5JLoTE) |
+
+## Add-ons
+
+Blocks you add to any style's prompts.
+
+| Style | Fits | Demo |
+|---|---|---|
+| [Festive Winter / Festive Summer](Festive-Add-ons) | Christmas snow or summer-sun blocks to add to any style | [▶ Winter](https://youtu.be/YOMQUbGsZU0) · [▶ Summer](https://youtu.be/tA0AHdnvbcU) |
 
 ## How each demo was made
 

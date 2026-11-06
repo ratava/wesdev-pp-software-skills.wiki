@@ -152,7 +152,7 @@ flowchart LR
     E --> F["Logistics: generation budget, takes per clip, who operates VE, chaining, editing, review cadence"]
 ```
 
-**Art style.** Claude offers three styles that suit the concept, each with strengths and risks. All 43 supported styles, with demo clips, are in the [style catalogue](Styles).
+**Art style.** Claude offers three styles that suit the concept, each with strengths and risks. All 67 supported styles, with demo clips, are in the [style catalogue](Styles).
 
 **Feasibility check.** Before the bible is written, the plan is compared against what VideoExpress does well (one clear subject, steady camera, light changes, two-character staging, short dialogue), what needs care (long chains, POV, night and neon, crowds), and what it does badly (text in footage, many-limbed characters, complex fights in one clip). Workarounds are proposed before anything is committed.
 
