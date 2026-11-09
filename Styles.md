@@ -118,7 +118,7 @@ Blocks you add to any style's prompts.
 
 | Style | Fits | Demo |
 |---|---|---|
-| [Festive Winter / Festive Summer](Festive-Add-ons) | Christmas snow or summer-sun blocks to add to any style | [▶ Winter](https://youtu.be/YOMQUbGsZU0) · [▶ Summer](https://youtu.be/tA0AHdnvbcU) |
+| [Festive Winter / Festive Summer / Thanksgiving](Festive-Add-ons) | Christmas snow, Christmas summer-sun or Thanksgiving harvest-table blocks to add to any style | [▶ Winter](https://youtu.be/YOMQUbGsZU0) · [▶ Summer](https://youtu.be/tA0AHdnvbcU) |
 
 ## How each demo was made
 
