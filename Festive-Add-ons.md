@@ -2,7 +2,7 @@
 
 [![Watch the Festive add-ons demo](https://img.youtube.com/vi/YOMQUbGsZU0/hqdefault.jpg)](https://youtu.be/YOMQUbGsZU0)
 
-▶ **Demo clips:** Winter: https://youtu.be/YOMQUbGsZU0 · Summer: https://youtu.be/tA0AHdnvbcU
+▶ **Demo clips:** Winter: https://youtu.be/YOMQUbGsZU0 · Summer: https://youtu.be/tA0AHdnvbcU · Thanksgiving: https://youtu.be/3XelAuXjXpg
 
 **Group:** Add-on, new in v2.6 (Thanksgiving in v2.7) · **Fits:** Christmas snow, Christmas summer-sun or Thanksgiving harvest-table blocks to add to any style
 
