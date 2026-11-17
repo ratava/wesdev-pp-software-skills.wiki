@@ -296,11 +296,11 @@ The review sees sampled frames, not motion, and doesn't check lip-sync, so watch
 
 ```mermaid
 flowchart LR
-    Q{"Dialogue clip"} -- "default, with or without action" --> A["Method A: quoted lines in the multishot prompt; set the length by hand (~2 s per short line); you control the pause between speakers"]
+    Q{"Dialogue clip"} -- "default, with or without action" --> A["Method A: quoted lines in the multishot prompt; one segment per line, sized to it (two short lines: 0-4 s and 4-8 s in 8 s); the segments set the gap between speakers"]
     Q -- "if you prefer automatic timing" --> B["Method B: Lipsync HD dialog; up to 2 actors, each line under 100 characters; the pause between speakers is hard to control"]
 ```
 
-Two speakers per clip, maximum. Each character's voice is described once and repeated word for word everywhere it appears in the prompt, with the contrast between the two voices stated, and the listener's mouth is closed in the start image. In clips without dialogue, mouths stay closed or out of view.
+Two speakers per clip, maximum. **A clip prompt with speech is written in English**, whatever language you work in: only the spoken lines stay in your language, in plain double quotes, with "speaking [language] as a native [language] speaker" in each voice. Written in another language, even partly, two-speaker clips merged the voices, dropped lines or gave them to the wrong mouth. Image prompts and clips without speech stay in your language. No pauses are written between lines, and a line, an action and another line are split across two clips. In clips without dialogue, mouths stay closed or out of view.
 
 ---
 
