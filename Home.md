@@ -296,11 +296,11 @@ The review sees sampled frames, not motion, and doesn't check lip-sync, so watch
 
 ```mermaid
 flowchart LR
-    Q{"Does the clip have action besides talking?"} -- yes --> A["Method A: quoted lines in the multishot prompt; set the length by hand (~2 s per short line)"]
-    Q -- "no, talking heads" --> B["Method B: Lipsync HD dialog; up to 2 actors, each line under 100 characters; timing automatic"]
+    Q{"Dialogue clip"} -- "default, with or without action" --> A["Method A: quoted lines in the multishot prompt; set the length by hand (~2 s per short line); you control the pause between speakers"]
+    Q -- "if you prefer automatic timing" --> B["Method B: Lipsync HD dialog; up to 2 actors, each line under 100 characters; the pause between speakers is hard to control"]
 ```
 
-Two speakers per clip, maximum. In clips without dialogue, mouths stay closed or out of view.
+Two speakers per clip, maximum. Each character's voice is described once and repeated word for word everywhere it appears in the prompt, with the contrast between the two voices stated, and the listener's mouth is closed in the start image. In clips without dialogue, mouths stay closed or out of view.
 
 ---
 
