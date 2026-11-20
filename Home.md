@@ -206,7 +206,7 @@ Chaining gives smoother continuity but drift accumulates; fresh start images giv
 | Automatically enhance my image prompt | Off (it re-ticks itself; check before every image) |
 | Automatically enhance my video prompt | **Never on**: it rewrites the prompt and drops the bible |
 | Advanced Mode + Manual Video Length | On; slider set to the clip's length |
-| Use Consistent Character | On for clips with the reference characters, off for empty or POV shots |
+| Use Consistent Character | Affects Create Image only: on for start images with the reference characters, off for empty or POV images. Create Video ignores it, so a clip's characters come from its start image and prompt |
 | Video Only (No Sound) | Off when the prompt has a `[PRODUCTION SOUND]` block |
 | Lipsync HD Video | Only for Lipsync-dialog clips; set the length first |
 | Share this in the public gallery | Off unless you want it |
@@ -297,10 +297,10 @@ The review sees sampled frames, not motion, and doesn't check lip-sync, so watch
 ```mermaid
 flowchart LR
     Q{"Dialogue clip"} -- "default, with or without action" --> A["Method A: quoted lines in the multishot prompt; one segment per line, sized to it (two short lines: 0-4 s and 4-8 s in 8 s); the segments set the gap between speakers"]
-    Q -- "if you prefer automatic timing" --> B["Method B: Lipsync HD dialog; up to 2 actors, each line under 100 characters; the pause between speakers is hard to control"]
+    Q -- "if you prefer automatic timing" --> B["Method B: Lipsync HD dialog; up to 2 actors, each line under 100 characters; no pause between speakers, emotion tags do nothing"]
 ```
 
-Two speakers per clip, maximum. **A clip prompt with speech is written in English**, whatever language you work in: only the spoken lines stay in your language, in plain double quotes, with "speaking [language] as a native [language] speaker" in each voice. Written in another language, even partly, two-speaker clips merged the voices, dropped lines or gave them to the wrong mouth. Image prompts and clips without speech stay in your language. No pauses are written between lines, and a line, an action and another line are split across two clips. In clips without dialogue, mouths stay closed or out of view.
+Two speakers per clip, maximum. **Every prompt is written in English**, image or clip, with or without speech, whatever language you work in: only the spoken lines stay in your language, in plain double quotes, with "speaking [language] as a native [language] speaker" in each voice. Written in another language, even partly, two-speaker clips merged the voices, dropped lines or gave them to the wrong mouth. VideoExpress translates non-English prompts before it uses them, and word order and nouns go wrong. If you don't work in English, the skill offers to show each prompt in your language as well, for checking only; the English prompt is the one to paste. No pauses are written between lines. A line, an action and another line stay in one clip while they fit 10 seconds with room to spare (a full sentence counts three to four seconds, a laugh two or more); when it's close, the skill splits at the action, because VideoExpress lets a laugh run long and squeezes or drops the answer. In the Lipsync HD dialog, lines in another language work (French tested), with its Video Prompt in English. In clips without dialogue, mouths stay closed or out of view.
 
 ---
 
@@ -340,6 +340,8 @@ flowchart LR
 ```
 
 Save the project after every couple of timeline additions; only a saved timeline survives a reload.
+
+VideoExpress exports up to 10 minutes. For a longer video, the skill splits it into parts with **Save Project As** at a clean cut (never **New**, which overwrites the master), and you export each part with the same settings.
 
 ---
 
