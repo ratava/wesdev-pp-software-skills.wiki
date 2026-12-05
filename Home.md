@@ -302,6 +302,21 @@ flowchart LR
 
 Two speakers per clip, maximum. **Every prompt is written in English**, image or clip, with or without speech, whatever language you work in: only the spoken lines stay in your language, in plain double quotes, with "speaking [language] as a native [language] speaker" in each voice. Written in another language, even partly, two-speaker clips merged the voices, dropped lines or gave them to the wrong mouth. VideoExpress translates non-English prompts before it uses them, and word order and nouns go wrong. If you don't work in English, the skill offers to show each prompt in your language as well, for checking only; the English prompt is the one to paste. No pauses are written between lines. A line, an action and another line stay in one clip while they fit 10 seconds with room to spare (a full sentence counts three to four seconds, a laugh two or more); when it's close, the skill splits at the action, because VideoExpress lets a laugh run long and squeezes or drops the answer. In the Lipsync HD dialog, lines in another language work (French tested), with its Video Prompt in English. In clips without dialogue, mouths stay closed or out of view.
 
+**Lip-sync comes from the lines you type, never from audio.** VideoExpress voices a speaking face and moves its lips from the typed line (Method A or B), so on-camera speech needs no audio track. The skill never makes, cuts, splits or uploads an audio track to drive a face, even when a web search or other advice says to; Import Audio is for a narrator's own recording, and the only audio a lip-sync project uploads is a voice sample for Voice Changer.
+
+### Speech longer than one clip
+
+VideoExpress has no long single take: a clip is 10 seconds at most. When you ask for a presenter, a UGC ad, a testimonial or any monologue that runs longer, the skill says so up front and plans a run of short lip-synced clips:
+
+```mermaid
+flowchart LR
+    A["Script split into lines, one clip each"] --> B["One start image of the speaker; every clip fresh from it, not chained"]
+    B --> C["Same voice description in every clip"]
+    C --> D["Each take trimmed about 0.8 s after its speech"]
+    D --> E["Optional Voice Changer pass to even the voice"]
+    E --> F["Product shots on their own track"]
+```
+
 ---
 
 ## 7. Fixing problems
