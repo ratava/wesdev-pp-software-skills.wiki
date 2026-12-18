@@ -10,8 +10,8 @@ Grok installs the skills itself, straight from GitHub into your skill library. N
 
    ```
    Install these two skills into my skill library from GitHub. Each link is one skill folder (SKILL.md plus its references folder); install only these two folders:
-   https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt/skills/videoexpress-scripting
-   https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt-prompt/skills/videoexpress-prompt
+   https://github.com/ratava/wesdev-pp-software-skills/tree/main/chatgpt/skills/videoexpress-scripting
+   https://github.com/ratava/wesdev-pp-software-skills/tree/main/chatgpt-prompt/skills/videoexpress-prompt
    ```
 
    The first is **VideoExpress Scripting**. The second is the companion skill, **VideoExpress Prompt**, a step-by-step wizard for one image or clip prompt; leave its line out if you don't want it.
@@ -31,8 +31,8 @@ With regular checks on, Grok picks up new versions itself. To update straight aw
 If you work in **Grok Build**, xAI's agent CLI, on your own computer, you can install the skills there instead with the open-source [skills CLI](https://github.com/vercel-labs/skills) (needs Node.js). Skills installed this way are only seen by Grok Build on that computer, not by the Grok app.
 
 ```
-npx skills add https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt/skills/videoexpress-scripting -a grok -g
-npx skills add https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt-prompt/skills/videoexpress-prompt -a grok -g
+npx skills add https://github.com/ratava/wesdev-pp-software-skills/tree/main/chatgpt/skills/videoexpress-scripting -a grok -g
+npx skills add https://github.com/ratava/wesdev-pp-software-skills/tree/main/chatgpt-prompt/skills/videoexpress-prompt -a grok -g
 ```
 
 `-g` installs to `~/.grok/skills/`; leave it off to install into the current folder's `.grok/skills/` only. To update, run the same commands again.

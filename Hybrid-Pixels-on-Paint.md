@@ -25,4 +25,4 @@
 
 ---
 
-Source: [`hybrid-pixels-on-paint.md`](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/skills/videoexpress-scripting/references/styles/hybrid-pixels-on-paint.md) · Shared image recipe, video pattern and consistency rules: [styles README](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md) · [Style catalogue](Styles) · [Back to Home](Home)
+Source: [`hybrid-pixels-on-paint.md`](https://github.com/ratava/wesdev-pp-software-skills/blob/main/claude/skills/videoexpress-scripting/references/styles/hybrid-pixels-on-paint.md) · Shared image recipe, video pattern and consistency rules: [styles README](https://github.com/ratava/wesdev-pp-software-skills/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md) · [Style catalogue](Styles) · [Back to Home](Home)

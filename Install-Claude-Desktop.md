@@ -18,7 +18,7 @@ Claude Desktop can add this repo as a **personal plugin marketplace** and instal
 4. Enter the source and click **Sync**:
 
 ```
-ratava/videoexpress-scripting-skill
+ratava/wesdev-pp-software-skills
 ```
 
 <img width="726" height="399" alt="VE_Claude_Marketplace" src="https://github.com/user-attachments/assets/b7775ac2-9fe7-4ee5-935d-ae6dc97a6041" />
@@ -37,5 +37,5 @@ Providing the **Sync automatically** option was not turned off in the **Add Mark
 
 ## If something doesn't work
 - **The Plugins section is greyed out or the marketplace list is empty.** Plugins aren't available on your plan or workspace yet, or `plugins.claude.ai` isn't reachable from your network. Restart the app and try again; if it persists, use the zip install on the [Home page](Home#1-install) instead.
-- **"Marketplace sync failed."** Check the source is exactly `ratava/videoexpress-scripting-skill` with no `https://` or trailing slash.
+- **"Marketplace sync failed."** Check the source is exactly `ratava/wesdev-pp-software-skills` with no `https://` or trailing slash.
 - **Claude in Chrome** is only needed if you want Claude to drive app.videoexpress.ai for you. Planning and prompt writing work without it.

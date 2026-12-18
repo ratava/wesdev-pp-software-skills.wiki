@@ -9,7 +9,7 @@ Gemini uses the same build of the skills as ChatGPT and Grok (the `chatgpt/` and
 
 ## Gemini app (web and Mac)
 
-1. Download the zips from the [latest release](https://github.com/ratava/videoexpress-scripting-skill/releases/latest):
+1. Download the zips from the [latest release](https://github.com/ratava/wesdev-pp-software-skills/releases/latest):
    - `videoexpress-scripting-chatgpt.zip` for **VideoExpress Scripting**
    - `videoexpress-prompt-chatgpt.zip` for the companion skill, **VideoExpress Prompt** (optional: a step-by-step wizard for one image or clip prompt)
 
@@ -38,8 +38,8 @@ The Gemini app doesn't update skills from GitHub. When a new version is released
 In [Gemini CLI](https://geminicli.com) on your own computer, install each skill straight from GitHub:
 
 ```
-gemini skills install https://github.com/ratava/videoexpress-scripting-skill.git --path chatgpt/skills/videoexpress-scripting
-gemini skills install https://github.com/ratava/videoexpress-scripting-skill.git --path chatgpt-prompt/skills/videoexpress-prompt
+gemini skills install https://github.com/ratava/wesdev-pp-software-skills.git --path chatgpt/skills/videoexpress-scripting
+gemini skills install https://github.com/ratava/wesdev-pp-software-skills.git --path chatgpt-prompt/skills/videoexpress-prompt
 ```
 
 The second line is the companion skill; leave it out if you don't want it. Skills install for your user by default; add `--scope workspace` to install into the current project only. Check they loaded with `/skills list` inside a session.
@@ -50,7 +50,7 @@ To update, uninstall and install again:
 
 ```
 gemini skills uninstall videoexpress-scripting
-gemini skills install https://github.com/ratava/videoexpress-scripting-skill.git --path chatgpt/skills/videoexpress-scripting
+gemini skills install https://github.com/ratava/wesdev-pp-software-skills.git --path chatgpt/skills/videoexpress-scripting
 ```
 
 Skills installed this way are only seen by Gemini CLI on that computer, not by the Gemini app.

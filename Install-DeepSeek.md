@@ -15,7 +15,7 @@ DeepSeek uses the same build of the skills as ChatGPT, Grok and Gemini. There ar
 
 <!-- screenshot: 1 DeepSeek_Plugins_Add.png -->
 
-3. Enter `github:ratava/videoexpress-scripting-skill` and click **Install**. Leave **Registry** as it is.
+3. Enter `github:ratava/wesdev-pp-software-skills` and click **Install**. Leave **Registry** as it is.
 
 <!-- screenshot: 2 DeepSeek_Add_Plugin_Dialog.png -->
 
@@ -34,7 +34,7 @@ DeepSeek uses the same build of the skills as ChatGPT, Grok and Gemini. There ar
 You can install the same plugin with the `dsh` command. In the desktop app, choose **Manage dsh Command… → Install** once, then **quit the app fully** (including from the system tray) and run in a new terminal:
 
 ```
-dsh plugin --profile desktop add github:ratava/videoexpress-scripting-skill
+dsh plugin --profile desktop add github:ratava/wesdev-pp-software-skills
 ```
 
 <!-- screenshot: 5 DeepSeek_CLI_Install.png -->
@@ -49,7 +49,7 @@ DeepSeek Harness doesn't update third-party plugins by itself. To get a new rele
 
 This works in the DeepSeek Harness desktop app, the `dsh` command and Deep Code.
 
-1. Download the zips from the [latest release](https://github.com/ratava/videoexpress-scripting-skill/releases/latest):
+1. Download the zips from the [latest release](https://github.com/ratava/wesdev-pp-software-skills/releases/latest):
    - `videoexpress-scripting-chatgpt.zip` for **VideoExpress Scripting**
    - `videoexpress-prompt-chatgpt.zip` for the companion skill, **VideoExpress Prompt** (optional)
 

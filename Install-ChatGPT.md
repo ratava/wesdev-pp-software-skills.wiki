@@ -10,7 +10,7 @@
 
 <img width="1279" height="813" alt="ChatGPT-Plugins" src="https://github.com/user-attachments/assets/0941f2af-0aa6-4e7c-82d5-11773f146943" />
 
-3. In Source enter **ratava/videoexpress-scripting-skill**
+3. In Source enter **ratava/wesdev-pp-software-skills**
 
 <img width="619" height="429" alt="Screenshot 2026-10-03 152225" src="https://github.com/user-attachments/assets/a3eff59d-7abb-43e4-8036-edb2b481ba90" />
 

@@ -9,7 +9,7 @@ The visual catalogue of every Creative mode style the skill supports: each page 
 - 🎬 [v2.2 new styles reel](https://youtu.be/HKx2000WEyc): every style added in v2.2
 - 📺 [Full playlist](https://www.youtube.com/playlist?list=PLGPXytdy02o0)
 
-Repository: https://github.com/ratava/videoexpress-scripting-skill · Style index in the skill: [`references/styles/README.md`](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md)
+Repository: https://github.com/ratava/wesdev-pp-software-skills · Style index in the skill: [`references/styles/README.md`](https://github.com/ratava/wesdev-pp-software-skills/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md)
 
 ## Existing styles (11)
 

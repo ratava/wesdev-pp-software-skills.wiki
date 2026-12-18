@@ -19,10 +19,10 @@ Plugins need a paid Claude plan (Pro, Max, Team or Enterprise).
 2. If you haven't installed VideoExpress Scripting yet, add the marketplace first: choose **+ Add**, then **Add Marketplace**, enter the source below and click **Sync**.
 
    ```
-   ratava/videoexpress-scripting-skill
+   ratava/wesdev-pp-software-skills
    ```
 
-3. Open the **Discover** tab at the top of the Plugins page. **VideoExpress Prompt** is listed there (under **New plugins** when it's new, or search for "VideoExpress"), from **videoexpress-scripting-skill**.
+3. Open the **Discover** tab at the top of the Plugins page. **VideoExpress Prompt** is listed there (under **New plugins** when it's new, or search for "VideoExpress"), from **wesdev-pp-software-skills** (or **videoexpress-scripting-skill** if you added the marketplace before the repo was renamed in December 2026).
 4. Click **+** on it to install.
 5. Start a chat and try: *"Help me write one VideoExpress clip prompt."*
 
@@ -34,7 +34,7 @@ Once installed, updates arrive automatically while **Sync automatically** is lef
 
 1. In ChatGPT, open **Settings → Plugins**.
 2. If you already installed VideoExpress Scripting, the marketplace is already added: skip to step 4.
-3. Otherwise click **Add → Add a Marketplace** and enter **ratava/videoexpress-scripting-skill** as the source.
+3. Otherwise click **Add → Add a Marketplace** and enter **ratava/wesdev-pp-software-skills** as the source.
 4. Open the **Personal** tab and click **+** next to **VideoExpress Prompt**.
 5. Start a chat and try: *"Help me write one VideoExpress clip prompt."*
 
@@ -48,7 +48,7 @@ Grok skills are available on the free trial and paid plans only. Grok installs t
 
    ```
    Install this skill into my skill library from GitHub. The link is one skill folder (SKILL.md plus its references folder); install only this folder:
-   https://github.com/ratava/videoexpress-scripting-skill/tree/main/chatgpt-prompt/skills/videoexpress-prompt
+   https://github.com/ratava/wesdev-pp-software-skills/tree/main/chatgpt-prompt/skills/videoexpress-prompt
    ```
 
    Use this folder link, not the repo's home page: the repo also holds a Claude build with the same name.
@@ -62,14 +62,14 @@ Working in the local Grok Build CLI instead? See [Install in Grok](Install-Grok#
 
 Gemini skills need you to be 18 or over, signed in, with Keep Activity on.
 
-1. Download `videoexpress-prompt-chatgpt.zip` from the [latest release](https://github.com/ratava/videoexpress-scripting-skill/releases/latest) and **unzip it**. Upload the `videoexpress-prompt` folder inside it, not the zip: Gemini needs `SKILL.md` at the top of what you upload.
+1. Download `videoexpress-prompt-chatgpt.zip` from the [latest release](https://github.com/ratava/wesdev-pp-software-skills/releases/latest) and **unzip it**. Upload the `videoexpress-prompt` folder inside it, not the zip: Gemini needs `SKILL.md` at the top of what you upload.
 2. At [gemini.google.com](https://gemini.google.com) or in the Gemini app on Mac, open **Customize → Skills**, click **Create → Upload**, select the folder and click **Create**.
 3. Start a new chat and try: *"Help me write one VideoExpress clip prompt."*
 
 In Gemini CLI instead:
 
 ```
-gemini skills install https://github.com/ratava/videoexpress-scripting-skill.git --path chatgpt-prompt/skills/videoexpress-prompt
+gemini skills install https://github.com/ratava/wesdev-pp-software-skills.git --path chatgpt-prompt/skills/videoexpress-prompt
 ```
 
 Updating, and step-by-step detail: [Install in Gemini](Install-Gemini).

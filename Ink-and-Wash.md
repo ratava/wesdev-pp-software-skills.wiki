@@ -25,4 +25,4 @@
 
 ---
 
-Source: [`ink-and-wash.md`](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/skills/videoexpress-scripting/references/styles/ink-and-wash.md) · Shared image recipe, video pattern and consistency rules: [styles README](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md) · [Style catalogue](Styles) · [Back to Home](Home)
+Source: [`ink-and-wash.md`](https://github.com/ratava/wesdev-pp-software-skills/blob/main/claude/skills/videoexpress-scripting/references/styles/ink-and-wash.md) · Shared image recipe, video pattern and consistency rules: [styles README](https://github.com/ratava/wesdev-pp-software-skills/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md) · [Style catalogue](Styles) · [Back to Home](Home)

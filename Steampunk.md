@@ -25,4 +25,4 @@
 
 ---
 
-Source: [`steampunk.md`](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/skills/videoexpress-scripting/references/styles/steampunk.md) · Shared image recipe, video pattern and consistency rules: [styles README](https://github.com/ratava/videoexpress-scripting-skill/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md) · [Style catalogue](Styles) · [Back to Home](Home)
+Source: [`steampunk.md`](https://github.com/ratava/wesdev-pp-software-skills/blob/main/claude/skills/videoexpress-scripting/references/styles/steampunk.md) · Shared image recipe, video pattern and consistency rules: [styles README](https://github.com/ratava/wesdev-pp-software-skills/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md) · [Style catalogue](Styles) · [Back to Home](Home)

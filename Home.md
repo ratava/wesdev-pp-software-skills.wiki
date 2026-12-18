@@ -32,12 +32,12 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 
 | Platform | How |
 |---|---|
-| **Claude Desktop** (recommended) | Add this repo as a plugin marketplace: **Customize → Personal plugins → + → Browse plugins → Add marketplace**, enter `ratava/videoexpress-scripting-skill`, click **Sync**, then install VideoExpress Scripting. Step-by-step with screenshots: [[Install Claude Desktop]]. Updates arrive automatically while **Sync automatically** is left on. |
-| **Claude** web or mobile | Download `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) and upload it under **Customize → Skills** (turn on **Code execution and file creation** under **Settings → Capabilities** first). |
-| **ChatGPT** (recommended) | Add this repo as a plugin marketplace: **Settings → Plugins → Add → Add a Marketplace**, source `ratava/videoexpress-scripting-skill`, then install VideoExpress Scripting from the **Personal** tab. Step-by-step with screenshots: [[Install ChatGPT]]. |
+| **Claude Desktop** (recommended) | Add this repo as a plugin marketplace: **Customize → Personal plugins → + → Browse plugins → Add marketplace**, enter `ratava/wesdev-pp-software-skills`, click **Sync**, then install VideoExpress Scripting. Step-by-step with screenshots: [[Install Claude Desktop]]. Updates arrive automatically while **Sync automatically** is left on. |
+| **Claude** web or mobile | Download `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/wesdev-pp-software-skills/releases) and upload it under **Customize → Skills** (turn on **Code execution and file creation** under **Settings → Capabilities** first). |
+| **ChatGPT** (recommended) | Add this repo as a plugin marketplace: **Settings → Plugins → Add → Add a Marketplace**, source `ratava/wesdev-pp-software-skills`, then install VideoExpress Scripting from the **Personal** tab. Step-by-step with screenshots: [[Install ChatGPT]]. |
 | **ChatGPT** without plugins | Upload `videoexpress-scripting-chatgpt.zip` in ChatGPT's skills settings (or paste `SKILL.md` into a Project's instructions if your plan has no skills yet). |
 | **Grok** | Ask Grok to install the skill from its GitHub folder link (free trial and paid plans only); answer yes to regular update checks. Paste-ready message and steps: [[Install Grok]]. |
-| **Gemini** | Unzip `videoexpress-scripting-chatgpt.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) and upload the `videoexpress-scripting` folder under **Customize → Skills → Create → Upload** at gemini.google.com or in the Mac app, or install it in Gemini CLI with one command. Steps: [[Install Gemini]]. |
+| **Gemini** | Unzip `videoexpress-scripting-chatgpt.zip` from the [releases page](https://github.com/ratava/wesdev-pp-software-skills/releases) and upload the `videoexpress-scripting` folder under **Customize → Skills → Create → Upload** at gemini.google.com or in the Mac app, or install it in Gemini CLI with one command. Steps: [[Install Gemini]]. |
 
 **Companion skill:** VideoExpress Prompt writes a single image or clip prompt with the same rules. It installs from the same marketplace (or by asking Grok to install it, or the same way in Gemini): [[Install VideoExpress Prompt]].
 
@@ -385,4 +385,4 @@ For a single prompt, Claude reads only the template, the prompt rules and whiche
 
 ---
 
-Repository: https://github.com/ratava/videoexpress-scripting-skill · Licence: CC BY-NC 4.0 · Independent community skill, not affiliated with VideoExpress or PaulPonna.com.
+Repository: https://github.com/ratava/wesdev-pp-software-skills · Licence: CC BY-NC 4.0 · Independent community skill, not affiliated with VideoExpress or PaulPonna.com.

@@ -27,7 +27,7 @@ Plan features change often. The tables below reflect the Claude and ChatGPT pric
 | Let Claude drive VideoExpress in the browser (**Claude in Chrome**) | ❌ | ✅ |
 | Access to the most capable models | ❌ | ✅ |
 
-**On Free:** turn on **Code execution and file creation** under **Settings → Capabilities**, then upload `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases) under **Customize → Skills**. You can plan, write the script and get every prompt; you paste the prompts into VideoExpress yourself (the manual operating mode).
+**On Free:** turn on **Code execution and file creation** under **Settings → Capabilities**, then upload `videoexpress-scripting-claude.zip` from the [releases page](https://github.com/ratava/wesdev-pp-software-skills/releases) under **Customize → Skills**. You can plan, write the script and get every prompt; you paste the prompts into VideoExpress yourself (the manual operating mode).
 
 **On a paid plan:** install from the marketplace in Claude Desktop so the skill appears as a plugin, and add the [Claude in Chrome](https://chromewebstore.google.com/detail/fcoeoabgfenejglbffodgkkbkcdhcgfn) extension if you want the assisted or automatic operating modes.
 
