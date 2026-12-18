@@ -41,6 +41,8 @@ The VideoExpress Scripting skill turns an idea, a script or a song into a finish
 
 **Companion skill:** VideoExpress Prompt writes a single image or clip prompt with the same rules. It installs from the same marketplace (or by asking Grok to install it, or the same way in Gemini): [[Install VideoExpress Prompt]].
 
+**Artistly Picture Book:** turns a story script into a KDP picture book with Artistly pictures, using the same style sheets. It installs the same way, and in Claude Desktop there's also one plugin with all three skills: [[Install Artistly Picture Book]].
+
 **For the assisted and automatic modes** you also need a browser-capable assistant: **Claude in Chrome** for Claude, ChatGPT agent mode, or, for Grok and Gemini, a browser plugin in Grok Build or Gemini CLI. Planning and prompt writing work without it.
 
 Start a conversation with something like *"I've got an idea for a VideoExpress video. Help me plan it."* The skill takes over from there.

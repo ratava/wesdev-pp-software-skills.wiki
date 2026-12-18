@@ -9,6 +9,7 @@
   - [Gemini](Install-Gemini)
   - [DeepSeek](Install-DeepSeek)
   - [VideoExpress Prompt (companion skill)](Install-VideoExpress-Prompt)
+  - [Artistly Picture Book (and all three in one plugin)](Install-Artistly-Picture-Book)
 - [Start methods](Home#3-choose-how-to-start)
 - [Operating modes](Home#6-generate-choose-an-operating-mode)
 - [Fixing problems](Home#7-fixing-problems)
