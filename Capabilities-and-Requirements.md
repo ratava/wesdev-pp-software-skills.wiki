@@ -1,7 +1,5 @@
 # Capabilities and Requirements
 
-This page is being prepared. It will show, for each AI assistant, whether it can run the VideoExpress Scripting skill, how the skill is installed, and whether it can drive VideoExpress in your browser.
+**This page has moved to the new documentation site:** [docs.wesdev.com.au/videoexpress/capabilities/](https://docs.wesdev.com.au/videoexpress/capabilities/)
 
-Support for custom skills and browser control changes often and differs by plan, so check your assistant's current plan details before you rely on a feature.
-
-Until this page is ready, see [Requirements and Recommendations](Requirements-and-Recommendations).
+The wiki is no longer updated. Everything that was here, and everything new, is at [docs.wesdev.com.au](https://docs.wesdev.com.au/).

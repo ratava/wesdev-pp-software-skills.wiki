@@ -1,5 +1,5 @@
 # This page has moved
 
-The ChatGPT install guide is now at **[Install ChatGPT](Install-ChatGPT)**.
+**This page has moved to the new documentation site:** [docs.wesdev.com.au/install/chatgpt-codex/](https://docs.wesdev.com.au/install/chatgpt-codex/)
 
-The skill is installed and used in ChatGPT itself, not in Codex. Please update any bookmarks.
+The wiki is no longer updated. Everything that was here, and everything new, is at [docs.wesdev.com.au](https://docs.wesdev.com.au/).

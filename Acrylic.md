@@ -1,28 +1,5 @@
 # Acrylic Painting (thick opaque paint, bright and bold)
 
-[![Watch the Acrylic demo](https://img.youtube.com/vi/DSxSGc_ih2M/hqdefault.jpg)](https://youtu.be/DSxSGc_ih2M)
+**This page has moved to the new documentation site:** [docs.wesdev.com.au/videoexpress/styles/acrylic/](https://docs.wesdev.com.au/videoexpress/styles/acrylic/)
 
-▶ **Demo clip:** https://youtu.be/DSxSGc_ih2M
-
-**Group:** New in v2.2 · **Fits:** bold saturated thick paint
-
-**See all styles:** [Existing presets reel](https://youtu.be/FGaEioxNt3Y) · [v2.2 new styles reel](https://youtu.be/HKx2000WEyc) · [Full playlist](https://www.youtube.com/playlist?list=PLGPXytdy02o0)
-
----
-
-## Style sheet
-
-**Type**: custom, tested in production (pass; reviewer note: "stunning")
-
-- **Medium phrase**: "Acrylic painting in thick opaque paint on stretched canvas, widescreen 16:9, the canvas filling the whole frame." Video anchor: "Acrylic painting animation in thick opaque paint on canvas: bold saturated colour, confident brush and palette-knife strokes with visible ridges, hard clean edges between colours, a slight sheen, strokes that hold their place while the subject moves in a stepped painted cadence, painted, not rendered."
-- **Character design**: bold shapes built from loaded single strokes (feathers as one stroke each), fat dabs for small bright features, one dot with a highlight for an eye; hard clean edges where colours meet, no blending.
-- **Materials / rendering**: brighter and flatter than oil, heavier than gouache; visible ridges and brush texture, palette-knife scrapes, canvas weave in thinner areas, slight plastic sheen on the heaviest strokes, saturated high-contrast palette. Nothing drawn or outlined.
-- **Light**: bright direct sunlight read as a hard-edged pale highlight stroke and a short solid dark shadow shape.
-- **Motion**: a strut, a stop, one wing flap; stepped painted movement; one tracking move.
-- **Stability line**: "Strictly thick opaque acrylic on canvas, bold strokes with visible ridges, hard clean colour edges, no blending, stepped painted cadence, canvas weave and sheen visible throughout, strokes that stay in place and do not boil, swim or re-paint, stable saturated colour, consistent painting of the subject."
-- **Guards**: no outlines, no soft blending or glazing, no photographic textures, no digital gradients, no photorealism, no 3D rendering, no live-action look, no signage.
-- **Known failures**: none in the test take (rooster strutting to a barn door).
-
----
-
-Source: [`acrylic.md`](https://github.com/ratava/wesdev-pp-software-skills/blob/main/claude/skills/videoexpress-scripting/references/styles/acrylic.md) · Shared image recipe, video pattern and consistency rules: [styles README](https://github.com/ratava/wesdev-pp-software-skills/blob/main/claude/skills/videoexpress-scripting/references/styles/README.md) · [Style catalogue](Styles) · [Back to Home](Home)
+The wiki is no longer updated. Everything that was here, and everything new, is at [docs.wesdev.com.au](https://docs.wesdev.com.au/).
